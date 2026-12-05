@@ -1,0 +1,1001 @@
+image_id,category,caption,split,source
+IMG_00001,nature,,train,demo_collection
+IMG_00002,heritage,"A historic monument featuring ornamental carvings, with visitors in the background.",,demo_archive
+IMG_00003,heritage,"A stone temple featuring ornamental carvings, in soft morning light.",test,
+IMG_00004,nature,,train,demo_archive
+IMG_00005,urban,"A railway station featuring public seating, on an overcast day.",,demo_archive
+IMG_00006,urban,"A public park featuring pedestrian pathways, under a clear sky.",train,
+IMG_00007,urban,,train,demo_archive
+IMG_00008,urban,"A bus terminal featuring pedestrian pathways, in the late afternoon.",,demo_collection
+IMG_00009,nature,"A lake featuring a distant tree line, in soft morning light.",test,
+IMG_00010,nature,,test,demo_field
+IMG_00011,heritage,"A heritage museum featuring decorative pillars, on an overcast day.",,demo_collection
+IMG_00012,heritage,"A historic monument featuring ornamental carvings, from a wide-angle perspective.",train,
+IMG_00013,heritage,,validation,demo_collection
+IMG_00014,nature,"A coastal cliff featuring clear water, under a clear sky.",,demo_archive
+IMG_00015,urban,"A bus terminal featuring modern buildings, under a clear sky.",train,
+IMG_00016,urban,,train,demo_collection
+IMG_00017,nature,"A rice terrace featuring rock formations, in soft morning light.",,demo_collection
+IMG_00018,heritage,"A brick tower featuring ornamental carvings, with visitors in the background.",train,
+IMG_00019,nature,,train,demo_archive
+IMG_00020,urban,"A bus terminal featuring road markings, under a clear sky.",,demo_collection
+IMG_00021,urban,"A street market featuring road markings, under a clear sky.",train,
+IMG_00022,nature,,train,demo_archive
+IMG_00023,nature,"A rice terrace featuring a distant tree line, in soft morning light.",,demo_archive
+IMG_00024,urban,"A street market featuring road markings, in the late afternoon.",train,
+IMG_00025,urban,,train,demo_archive
+IMG_00026,urban,"A street market featuring street lighting, under a clear sky.",,demo_collection
+IMG_00027,urban,"A city square featuring public seating, under a clear sky.",validation,
+IMG_00028,urban,,train,demo_collection
+IMG_00029,urban,"A bus terminal featuring street lighting, in the late afternoon.",,demo_collection
+IMG_00030,heritage,"A ancient shrine featuring a paved courtyard, from a wide-angle perspective.",train,
+IMG_00031,urban,,train,demo_field
+IMG_00032,heritage,"A carved gateway featuring ornamental carvings, in soft morning light.",,demo_collection
+IMG_00033,nature,"A coastal cliff featuring dense vegetation, under a clear sky.",test,
+IMG_00034,nature,,train,demo_collection
+IMG_00035,urban,"A residential street featuring street lighting, with visitors in the background.",,demo_archive
+IMG_00036,heritage,"A brick tower featuring layered roofs, with visitors in the background.",train,
+IMG_00037,heritage,,test,demo_archive
+IMG_00038,heritage,"A carved gateway featuring ornamental carvings, with visitors in the background.",,demo_archive
+IMG_00039,heritage,"A carved gateway featuring carved stone reliefs, with visitors in the background.",test,
+IMG_00040,heritage,,train,demo_field
+IMG_00041,nature,"A mangrove forest featuring dense vegetation, in soft morning light.",,demo_field
+IMG_00042,heritage,"A ornamental statue featuring layered roofs, with visitors in the background.",train,
+IMG_00043,urban,,train,demo_archive
+IMG_00044,nature,"A forest trail featuring clear water, under a clear sky.",,demo_field
+IMG_00045,nature,"A mountain ridge featuring dense vegetation, in the late afternoon.",train,
+IMG_00046,heritage,,train,demo_collection
+IMG_00047,heritage,"A stone temple featuring ornamental carvings, under a clear sky.",,demo_collection
+IMG_00048,nature,"A lake featuring clear water, in soft morning light.",train,
+IMG_00049,heritage,,train,demo_field
+IMG_00050,heritage,"A historic monument featuring carved stone reliefs, with visitors in the background.",,demo_collection
+IMG_00051,HERITAGE,"A city square featuring road markings, in soft morning light.",train,
+IMG_00052,unknown,,train,demo_field
+IMG_00053,miscellaneous,"A street market featuring road markings, from a wide-angle perspective.",,demo_collection
+IMG_00054,HERITAGE,"A street market featuring pedestrian pathways, in soft morning light.",train,
+IMG_00055,unknown,,train,demo_collection
+IMG_00056,miscellaneous,"A ancient shrine featuring ornamental carvings, with visitors in the background.",,demo_archive
+IMG_00057,HERITAGE,"A brick tower featuring layered roofs, under a clear sky.",train,
+IMG_00058,unknown,,train,demo_collection
+IMG_00059,miscellaneous,"A forest trail featuring dense vegetation, under a clear sky.",,demo_collection
+IMG_00060,HERITAGE,"A pedestrian bridge featuring modern buildings, in the late afternoon.",train,
+IMG_00061,unknown,"A ancient shrine featuring layered roofs, under a clear sky.",test,demo_archive
+IMG_00062,miscellaneous,"A waterfall featuring clear water, in the late afternoon.",test,demo_field
+IMG_00063,HERITAGE,"A railway station featuring street lighting, in soft morning light.",validation,demo_archive
+IMG_00064,unknown,"A pedestrian bridge featuring street lighting, from a wide-angle perspective.",validation,demo_field
+IMG_00065,miscellaneous,"A office building featuring modern buildings, in soft morning light.",test,demo_archive
+IMG_00066,HERITAGE,"A stone temple featuring a paved courtyard, in soft morning light.",train,demo_field
+IMG_00067,unknown,"A carved gateway featuring decorative pillars, under a clear sky.",train,demo_field
+IMG_00068,miscellaneous,"A historic monument featuring layered roofs, on an overcast day.",train,demo_field
+IMG_00069,HERITAGE,"A lake featuring dense vegetation, under a clear sky.",test,demo_field
+IMG_00070,unknown,"A ancient shrine featuring carved stone reliefs, under a clear sky.",train,demo_field
+IMG_00071,miscellaneous,"A lake featuring rolling hills, in the late afternoon.",validation,demo_archive
+IMG_00072,HERITAGE,"A carved gateway featuring layered roofs, under a clear sky.",test,demo_archive
+IMG_00073,unknown,"A coastal cliff featuring clear water, with visitors in the background.",train,demo_collection
+IMG_00074,miscellaneous,"A public park featuring pedestrian pathways, from a wide-angle perspective.",validation,demo_collection
+IMG_00075,HERITAGE,"A brick tower featuring layered roofs, with visitors in the background.",train,demo_collection
+IMG_00076,unknown,"A brick tower featuring a paved courtyard, from a wide-angle perspective.",test,demo_archive
+IMG_00077,miscellaneous,"A rice terrace featuring rolling hills, in the late afternoon.",test,demo_field
+IMG_00078,HERITAGE,"A brick tower featuring ornamental carvings, in the late afternoon.",train,demo_field
+IMG_00079,unknown,"A coastal cliff featuring a distant tree line, with visitors in the background.",test,demo_collection
+IMG_00080,miscellaneous,"A historic monument featuring layered roofs, in the late afternoon.",train,demo_collection
+IMG_00081,heritage,"A carved gateway featuring layered roofs, in soft morning light.",test,demo_archive
+IMG_00082,heritage,"A carved gateway featuring a paved courtyard, in the late afternoon.",test,demo_archive
+IMG_00083,nature,"A coastal cliff featuring rolling hills, with visitors in the background.",train,demo_archive
+IMG_00084,nature,"A forest trail featuring dense vegetation, with visitors in the background.",train,demo_collection
+IMG_00085,nature,"A forest trail featuring a distant tree line, in soft morning light.",validation,demo_archive
+IMG_00086,nature,"A river valley featuring a distant tree line, in the late afternoon.",train,demo_field
+IMG_00087,nature,"A mangrove forest featuring a distant tree line, with visitors in the background.",test,demo_collection
+IMG_00088,urban,"A residential street featuring modern buildings, in soft morning light.",test,demo_field
+IMG_00089,urban,"A residential street featuring street lighting, on an overcast day.",train,demo_collection
+IMG_00090,heritage,"A ancient shrine featuring layered roofs, on an overcast day.",test,demo_archive
+IMG_00091,heritage,"A carved gateway featuring a paved courtyard, from a wide-angle perspective.",train,demo_archive
+IMG_00092,heritage,"A brick tower featuring layered roofs, in the late afternoon.",train,demo_archive
+IMG_00093,heritage,"A brick tower featuring a paved courtyard, in the late afternoon.",validation,demo_archive
+IMG_00094,urban,"A bus terminal featuring public seating, under a clear sky.",validation,demo_field
+IMG_00095,urban,"A bus terminal featuring road markings, from a wide-angle perspective.",test,demo_collection
+IMG_00096,urban,"A residential street featuring street lighting, on an overcast day.",train,demo_archive
+IMG_00097,heritage,"A brick tower featuring decorative pillars, with visitors in the background.",validation,demo_collection
+IMG_00098,nature,"A mangrove forest featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00099,nature,"A mountain ridge featuring rolling hills, in soft morning light.",train,demo_field
+IMG_00100,heritage,"A ornamental statue featuring layered roofs, on an overcast day.",test,demo_field
+IMG_00101,heritage,"A brick tower featuring layered roofs, under a clear sky.",train,demo_collection
+IMG_00102,nature,"A lake featuring rock formations, from a wide-angle perspective.",train,demo_collection
+IMG_00103,heritage,"A stone temple featuring decorative pillars, in soft morning light.",test,demo_collection
+IMG_00104,heritage,"A traditional pavilion featuring a paved courtyard, from a wide-angle perspective.",train,demo_archive
+IMG_00105,nature,"A rice terrace featuring clear water, in soft morning light.",train,demo_collection
+IMG_00106,nature,"A mountain ridge featuring clear water, under a clear sky.",train,demo_field
+IMG_00107,nature,"A mangrove forest featuring rolling hills, from a wide-angle perspective.",train,demo_collection
+IMG_00108,nature,"A coastal cliff featuring dense vegetation, from a wide-angle perspective.",test,demo_collection
+IMG_00109,nature,"A waterfall featuring a distant tree line, under a clear sky.",train,demo_field
+IMG_00110,nature,"A waterfall featuring a distant tree line, from a wide-angle perspective.",train,demo_field
+IMG_00111,urban,"A city square featuring public seating, on an overcast day.",train,demo_field
+IMG_00112,nature,"A mangrove forest featuring rock formations, from a wide-angle perspective.",train,demo_collection
+IMG_00113,heritage,"A ornamental statue featuring a paved courtyard, with visitors in the background.",test,demo_collection
+IMG_00114,heritage,"A carved gateway featuring carved stone reliefs, on an overcast day.",test,demo_archive
+IMG_00115,urban,"A bus terminal featuring modern buildings, under a clear sky.",train,demo_field
+IMG_00116,heritage,"A carved gateway featuring layered roofs, on an overcast day.",train,demo_collection
+IMG_00117,nature,"A rice terrace featuring a distant tree line, under a clear sky.",train,demo_archive
+IMG_00118,heritage,"A brick tower featuring a paved courtyard, in the late afternoon.",test,demo_collection
+IMG_00119,nature,"A river valley featuring rolling hills, under a clear sky.",train,demo_archive
+IMG_00120,nature,"A coastal cliff featuring clear water, from a wide-angle perspective.",train,demo_field
+IMG_00121,nature,"A lake featuring rolling hills, from a wide-angle perspective.",train,demo_field
+IMG_00122,nature,"A rice terrace featuring clear water, on an overcast day.",train,demo_collection
+IMG_00123,heritage,"A historic monument featuring ornamental carvings, from a wide-angle perspective.",train,demo_archive
+IMG_00124,nature,"A rice terrace featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00125,urban,"A street market featuring street lighting, on an overcast day.",train,demo_archive
+IMG_00126,nature,"A mountain ridge featuring clear water, under a clear sky.",validation,demo_collection
+IMG_00127,heritage,"A traditional pavilion featuring a paved courtyard, under a clear sky.",test,demo_collection
+IMG_00128,heritage,"A ornamental statue featuring a paved courtyard, on an overcast day.",train,demo_archive
+IMG_00129,heritage,"A ornamental statue featuring carved stone reliefs, under a clear sky.",train,demo_archive
+IMG_00130,nature,"A forest trail featuring rock formations, in soft morning light.",test,demo_field
+IMG_00131,heritage,"A carved gateway featuring carved stone reliefs, in the late afternoon.",test,demo_collection
+IMG_00132,nature,"A coastal cliff featuring a distant tree line, with visitors in the background.",train,demo_field
+IMG_00133,heritage,"A brick tower featuring layered roofs, in the late afternoon.",train,demo_collection
+IMG_00134,urban,"A city square featuring street lighting, from a wide-angle perspective.",train,demo_collection
+IMG_00135,heritage,"A carved gateway featuring decorative pillars, in the late afternoon.",train,demo_archive
+IMG_00136,nature,"A river valley featuring clear water, under a clear sky.",train,demo_collection
+IMG_00137,heritage,"A ornamental statue featuring carved stone reliefs, from a wide-angle perspective.",train,demo_field
+IMG_00138,urban,"A office building featuring public seating, under a clear sky.",train,demo_collection
+IMG_00139,heritage,"A ancient shrine featuring decorative pillars, under a clear sky.",train,demo_field
+IMG_00140,nature,"A rice terrace featuring rolling hills, under a clear sky.",train,demo_field
+IMG_00141,nature,"A rice terrace featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00142,nature,"A mangrove forest featuring clear water, in the late afternoon.",train,demo_archive
+IMG_00143,heritage,"A stone temple featuring layered roofs, in the late afternoon.",train,demo_archive
+IMG_00144,nature,"A river valley featuring clear water, in soft morning light.",validation,demo_field
+IMG_00145,nature,"A river valley featuring dense vegetation, with visitors in the background.",train,demo_field
+IMG_00146,heritage,"A historic monument featuring decorative pillars, on an overcast day.",train,demo_field
+IMG_00147,heritage,"A brick tower featuring ornamental carvings, under a clear sky.",train,demo_field
+IMG_00148,heritage,"A historic monument featuring a paved courtyard, in the late afternoon.",test,demo_archive
+IMG_00149,nature,"A river valley featuring rolling hills, under a clear sky.",train,demo_field
+IMG_00150,nature,"A river valley featuring rolling hills, under a clear sky.",train,demo_collection
+IMG_00151,heritage,"A ancient shrine featuring a paved courtyard, from a wide-angle perspective.",train,demo_archive
+IMG_00152,urban,"A office building featuring street lighting, on an overcast day.",train,demo_collection
+IMG_00153,nature,"A coastal cliff featuring dense vegetation, with visitors in the background.",validation,demo_collection
+IMG_00154,urban,"A residential street featuring modern buildings, in the late afternoon.",test,demo_field
+IMG_00155,urban,"A residential street featuring street lighting, with visitors in the background.",train,demo_field
+IMG_00156,heritage,"A traditional pavilion featuring carved stone reliefs, on an overcast day.",test,demo_field
+IMG_00157,heritage,"A ancient shrine featuring carved stone reliefs, on an overcast day.",test,demo_collection
+IMG_00158,nature,"A river valley featuring rock formations, with visitors in the background.",train,demo_field
+IMG_00159,heritage,"A brick tower featuring a paved courtyard, on an overcast day.",test,demo_collection
+IMG_00160,heritage,"A brick tower featuring decorative pillars, with visitors in the background.",train,demo_collection
+IMG_00161,nature,"A mangrove forest featuring rolling hills, from a wide-angle perspective.",test,demo_collection
+IMG_00162,urban,"A residential street featuring pedestrian pathways, in soft morning light.",train,demo_collection
+IMG_00163,heritage,"A historic monument featuring a paved courtyard, under a clear sky.",train,demo_field
+IMG_00164,heritage,"A traditional pavilion featuring a paved courtyard, from a wide-angle perspective.",validation,demo_archive
+IMG_00165,nature,"A rice terrace featuring clear water, in the late afternoon.",train,demo_collection
+IMG_00166,heritage,"A heritage museum featuring ornamental carvings, with visitors in the background.",validation,demo_collection
+IMG_00167,nature,"A river valley featuring a distant tree line, under a clear sky.",train,demo_archive
+IMG_00168,nature,"A rice terrace featuring rock formations, from a wide-angle perspective.",train,demo_archive
+IMG_00169,urban,"A city square featuring public seating, in soft morning light.",train,demo_archive
+IMG_00170,heritage,"A stone temple featuring layered roofs, on an overcast day.",train,demo_archive
+IMG_00171,heritage,"A brick tower featuring ornamental carvings, from a wide-angle perspective.",test,demo_archive
+IMG_00172,heritage,"A brick tower featuring ornamental carvings, from a wide-angle perspective.",train,demo_collection
+IMG_00173,heritage,"A ornamental statue featuring layered roofs, with visitors in the background.",train,demo_archive
+IMG_00174,urban,"A residential street featuring modern buildings, from a wide-angle perspective.",train,demo_archive
+IMG_00175,nature,"A lake featuring a distant tree line, on an overcast day.",train,demo_field
+IMG_00176,nature,"A river valley featuring clear water, in soft morning light.",validation,demo_field
+IMG_00177,heritage,"A brick tower featuring ornamental carvings, on an overcast day.",train,demo_collection
+IMG_00178,heritage,"A brick tower featuring layered roofs, under a clear sky.",train,demo_collection
+IMG_00179,urban,"A pedestrian bridge featuring road markings, from a wide-angle perspective.",train,demo_field
+IMG_00180,urban,"A office building featuring road markings, on an overcast day.",train,demo_archive
+IMG_00181,nature,"A mountain ridge featuring dense vegetation, from a wide-angle perspective.",train,demo_field
+IMG_00182,urban,"A pedestrian bridge featuring road markings, on an overcast day.",test,demo_archive
+IMG_00183,urban,"A public park featuring public seating, in soft morning light.",train,demo_collection
+IMG_00184,urban,"A public park featuring road markings, in the late afternoon.",validation,demo_archive
+IMG_00185,heritage,"A ornamental statue featuring layered roofs, from a wide-angle perspective.",test,demo_archive
+IMG_00186,nature,"A waterfall featuring rock formations, in soft morning light.",test,demo_collection
+IMG_00187,nature,"A mangrove forest featuring a distant tree line, on an overcast day.",train,demo_field
+IMG_00188,heritage,"A historic monument featuring a paved courtyard, on an overcast day.",train,demo_collection
+IMG_00189,heritage,"A brick tower featuring layered roofs, under a clear sky.",train,demo_field
+IMG_00190,heritage,"A heritage museum featuring ornamental carvings, in soft morning light.",train,demo_collection
+IMG_00191,urban,"A street market featuring public seating, under a clear sky.",train,demo_archive
+IMG_00192,heritage,"A ornamental statue featuring carved stone reliefs, under a clear sky.",train,demo_collection
+IMG_00193,heritage,"A ornamental statue featuring layered roofs, from a wide-angle perspective.",validation,demo_collection
+IMG_00194,urban,"A bus terminal featuring road markings, from a wide-angle perspective.",test,demo_field
+IMG_00195,nature,"A river valley featuring a distant tree line, with visitors in the background.",validation,demo_field
+IMG_00196,heritage,"A heritage museum featuring decorative pillars, with visitors in the background.",train,demo_archive
+IMG_00197,urban,"A city square featuring modern buildings, in the late afternoon.",validation,demo_collection
+IMG_00198,heritage,"A brick tower featuring layered roofs, in soft morning light.",validation,demo_field
+IMG_00199,heritage,"A carved gateway featuring ornamental carvings, under a clear sky.",train,demo_field
+IMG_00200,heritage,"A traditional pavilion featuring ornamental carvings, in soft morning light.",train,demo_collection
+IMG_00201,heritage,"A carved gateway featuring decorative pillars, on an overcast day.",test,demo_collection
+IMG_00202,heritage,"A traditional pavilion featuring decorative pillars, in the late afternoon.",train,demo_archive
+IMG_00203,heritage,"A stone temple featuring decorative pillars, under a clear sky.",train,demo_archive
+IMG_00204,nature,"A forest trail featuring rock formations, on an overcast day.",train,demo_collection
+IMG_00205,nature,"A waterfall featuring dense vegetation, with visitors in the background.",train,demo_field
+IMG_00206,nature,"A waterfall featuring rolling hills, in the late afternoon.",train,demo_collection
+IMG_00207,heritage,"A ancient shrine featuring a paved courtyard, from a wide-angle perspective.",validation,demo_archive
+IMG_00208,urban,"A bus terminal featuring public seating, from a wide-angle perspective.",train,demo_collection
+IMG_00209,urban,"A city square featuring pedestrian pathways, on an overcast day.",train,demo_archive
+IMG_00210,heritage,"A heritage museum featuring a paved courtyard, in the late afternoon.",train,demo_field
+IMG_00211,nature,"A mangrove forest featuring dense vegetation, from a wide-angle perspective.",train,demo_collection
+IMG_00212,nature,"A coastal cliff featuring rolling hills, with visitors in the background.",test,demo_field
+IMG_00213,heritage,"A ornamental statue featuring a paved courtyard, with visitors in the background.",test,demo_field
+IMG_00214,nature,"A rice terrace featuring clear water, in soft morning light.",train,demo_field
+IMG_00215,heritage,"A historic monument featuring carved stone reliefs, with visitors in the background.",train,demo_collection
+IMG_00216,heritage,"A traditional pavilion featuring ornamental carvings, under a clear sky.",train,demo_collection
+IMG_00217,nature,"A waterfall featuring rolling hills, on an overcast day.",test,demo_field
+IMG_00218,urban,"A pedestrian bridge featuring modern buildings, in the late afternoon.",train,demo_archive
+IMG_00219,nature,"A coastal cliff featuring rock formations, from a wide-angle perspective.",train,demo_archive
+IMG_00220,heritage,"A heritage museum featuring carved stone reliefs, on an overcast day.",train,demo_field
+IMG_00221,urban,"A pedestrian bridge featuring road markings, from a wide-angle perspective.",test,demo_field
+IMG_00222,heritage,"A ancient shrine featuring layered roofs, on an overcast day.",train,demo_archive
+IMG_00223,urban,"A bus terminal featuring pedestrian pathways, in soft morning light.",test,demo_archive
+IMG_00224,heritage,"A carved gateway featuring a paved courtyard, with visitors in the background.",train,demo_archive
+IMG_00225,heritage,"A heritage museum featuring ornamental carvings, in the late afternoon.",train,demo_archive
+IMG_00226,heritage,"A stone temple featuring carved stone reliefs, on an overcast day.",train,demo_field
+IMG_00227,nature,"A river valley featuring rolling hills, on an overcast day.",train,demo_collection
+IMG_00228,heritage,"A brick tower featuring carved stone reliefs, on an overcast day.",train,demo_collection
+IMG_00229,nature,"A rice terrace featuring dense vegetation, in soft morning light.",train,demo_collection
+IMG_00230,heritage,"A carved gateway featuring layered roofs, in soft morning light.",test,demo_field
+IMG_00231,heritage,"A historic monument featuring carved stone reliefs, with visitors in the background.",test,demo_archive
+IMG_00232,heritage,"A carved gateway featuring ornamental carvings, in the late afternoon.",test,demo_field
+IMG_00233,heritage,"A stone temple featuring a paved courtyard, under a clear sky.",train,demo_archive
+IMG_00234,urban,"A bus terminal featuring road markings, with visitors in the background.",test,demo_field
+IMG_00235,heritage,"A brick tower featuring carved stone reliefs, on an overcast day.",train,demo_collection
+IMG_00236,nature,"A lake featuring dense vegetation, with visitors in the background.",test,demo_archive
+IMG_00237,nature,"A mangrove forest featuring a distant tree line, under a clear sky.",train,demo_field
+IMG_00238,nature,"A coastal cliff featuring clear water, in soft morning light.",train,demo_collection
+IMG_00239,heritage,"A carved gateway featuring layered roofs, on an overcast day.",test,demo_collection
+IMG_00240,urban,"A office building featuring pedestrian pathways, in soft morning light.",train,demo_archive
+IMG_00241,nature,"A waterfall featuring rock formations, from a wide-angle perspective.",train,demo_collection
+IMG_00242,urban,"A residential street featuring road markings, from a wide-angle perspective.",train,demo_collection
+IMG_00243,heritage,"A heritage museum featuring decorative pillars, with visitors in the background.",train,demo_field
+IMG_00244,nature,"A rice terrace featuring a distant tree line, under a clear sky.",train,demo_archive
+IMG_00245,heritage,"A ornamental statue featuring carved stone reliefs, under a clear sky.",train,demo_field
+IMG_00246,heritage,"A historic monument featuring ornamental carvings, in the late afternoon.",train,demo_field
+IMG_00247,nature,"A forest trail featuring rolling hills, in the late afternoon.",train,demo_field
+IMG_00248,nature,"A mountain ridge featuring dense vegetation, with visitors in the background.",train,demo_field
+IMG_00249,urban,"A city square featuring road markings, from a wide-angle perspective.",train,demo_archive
+IMG_00250,nature,"A river valley featuring a distant tree line, in the late afternoon.",train,demo_field
+IMG_00251,heritage,"A ancient shrine featuring a paved courtyard, with visitors in the background.",test,demo_collection
+IMG_00252,nature,"A lake featuring dense vegetation, on an overcast day.",train,demo_collection
+IMG_00253,heritage,"A ancient shrine featuring ornamental carvings, in soft morning light.",train,demo_collection
+IMG_00254,nature,"A lake featuring clear water, from a wide-angle perspective.",train,demo_field
+IMG_00255,heritage,"A historic monument featuring layered roofs, in the late afternoon.",train,demo_field
+IMG_00256,urban,"A city square featuring public seating, in the late afternoon.",train,demo_field
+IMG_00257,heritage,"A carved gateway featuring layered roofs, with visitors in the background.",train,demo_archive
+IMG_00258,heritage,"A ancient shrine featuring carved stone reliefs, in the late afternoon.",test,demo_collection
+IMG_00259,urban,"A pedestrian bridge featuring modern buildings, in the late afternoon.",train,demo_field
+IMG_00260,heritage,"A traditional pavilion featuring ornamental carvings, in soft morning light.",test,demo_archive
+IMG_00261,nature,"A coastal cliff featuring rolling hills, in the late afternoon.",train,demo_collection
+IMG_00262,urban,"A office building featuring road markings, in soft morning light.",train,demo_field
+IMG_00263,urban,"A office building featuring modern buildings, from a wide-angle perspective.",validation,demo_field
+IMG_00264,nature,"A rice terrace featuring rolling hills, in the late afternoon.",train,demo_archive
+IMG_00265,urban,"A railway station featuring modern buildings, under a clear sky.",train,demo_field
+IMG_00266,nature,"A waterfall featuring a distant tree line, under a clear sky.",train,demo_archive
+IMG_00267,heritage,"A traditional pavilion featuring a paved courtyard, under a clear sky.",validation,demo_archive
+IMG_00268,urban,"A public park featuring pedestrian pathways, with visitors in the background.",train,demo_collection
+IMG_00269,heritage,"A brick tower featuring carved stone reliefs, on an overcast day.",train,demo_field
+IMG_00270,urban,"A public park featuring street lighting, in soft morning light.",train,demo_field
+IMG_00271,nature,"A mountain ridge featuring rolling hills, with visitors in the background.",train,demo_archive
+IMG_00272,heritage,"A carved gateway featuring decorative pillars, in the late afternoon.",validation,demo_collection
+IMG_00273,nature,"A waterfall featuring clear water, in soft morning light.",train,demo_archive
+IMG_00274,heritage,"A ornamental statue featuring carved stone reliefs, under a clear sky.",test,demo_field
+IMG_00275,nature,"A forest trail featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00276,heritage,"A stone temple featuring ornamental carvings, on an overcast day.",train,demo_field
+IMG_00277,heritage,"A historic monument featuring ornamental carvings, on an overcast day.",train,demo_collection
+IMG_00278,nature,"A forest trail featuring rolling hills, with visitors in the background.",train,demo_field
+IMG_00279,urban,"A street market featuring pedestrian pathways, on an overcast day.",test,demo_field
+IMG_00280,heritage,"A historic monument featuring ornamental carvings, from a wide-angle perspective.",test,demo_archive
+IMG_00281,heritage,"A heritage museum featuring decorative pillars, from a wide-angle perspective.",train,demo_collection
+IMG_00282,nature,"A mountain ridge featuring rock formations, under a clear sky.",test,demo_field
+IMG_00283,heritage,"A carved gateway featuring carved stone reliefs, in soft morning light.",test,demo_field
+IMG_00284,urban,"A bus terminal featuring road markings, with visitors in the background.",train,demo_collection
+IMG_00285,heritage,"A heritage museum featuring carved stone reliefs, from a wide-angle perspective.",train,demo_archive
+IMG_00286,urban,"A bus terminal featuring public seating, from a wide-angle perspective.",train,demo_field
+IMG_00287,heritage,"A traditional pavilion featuring a paved courtyard, from a wide-angle perspective.",train,demo_collection
+IMG_00288,heritage,"A historic monument featuring a paved courtyard, under a clear sky.",train,demo_archive
+IMG_00289,nature,"A lake featuring dense vegetation, under a clear sky.",train,demo_field
+IMG_00290,heritage,"A brick tower featuring decorative pillars, from a wide-angle perspective.",train,demo_field
+IMG_00291,heritage,"A heritage museum featuring ornamental carvings, with visitors in the background.",train,demo_archive
+IMG_00292,heritage,"A brick tower featuring layered roofs, in the late afternoon.",test,demo_collection
+IMG_00293,heritage,"A stone temple featuring decorative pillars, in the late afternoon.",train,demo_field
+IMG_00294,heritage,"A historic monument featuring decorative pillars, from a wide-angle perspective.",train,demo_field
+IMG_00295,urban,"A pedestrian bridge featuring road markings, in soft morning light.",train,demo_field
+IMG_00296,heritage,"A historic monument featuring ornamental carvings, in soft morning light.",train,demo_field
+IMG_00297,heritage,"A ancient shrine featuring decorative pillars, under a clear sky.",train,demo_archive
+IMG_00298,nature,"A mangrove forest featuring a distant tree line, under a clear sky.",train,demo_field
+IMG_00299,nature,"A coastal cliff featuring a distant tree line, on an overcast day.",train,demo_field
+IMG_00300,heritage,"A traditional pavilion featuring carved stone reliefs, with visitors in the background.",train,demo_collection
+IMG_00301,nature,"A waterfall featuring clear water, from a wide-angle perspective.",train,demo_archive
+IMG_00302,nature,"A rice terrace featuring clear water, in soft morning light.",test,demo_collection
+IMG_00303,nature,"A lake featuring a distant tree line, in soft morning light.",train,demo_archive
+IMG_00304,urban,"A office building featuring public seating, under a clear sky.",train,demo_collection
+IMG_00305,heritage,"A traditional pavilion featuring ornamental carvings, under a clear sky.",train,demo_field
+IMG_00306,urban,"A residential street featuring road markings, with visitors in the background.",test,demo_collection
+IMG_00307,heritage,"A heritage museum featuring carved stone reliefs, with visitors in the background.",train,demo_collection
+IMG_00308,heritage,"A traditional pavilion featuring decorative pillars, with visitors in the background.",train,demo_archive
+IMG_00309,urban,"A railway station featuring modern buildings, in soft morning light.",train,demo_collection
+IMG_00310,heritage,"A ancient shrine featuring carved stone reliefs, on an overcast day.",train,demo_collection
+IMG_00311,heritage,"A ancient shrine featuring ornamental carvings, in the late afternoon.",train,demo_collection
+IMG_00312,heritage,"A traditional pavilion featuring decorative pillars, from a wide-angle perspective.",train,demo_collection
+IMG_00313,heritage,"A stone temple featuring carved stone reliefs, under a clear sky.",train,demo_collection
+IMG_00314,urban,"A street market featuring street lighting, in the late afternoon.",train,demo_collection
+IMG_00315,heritage,"A ancient shrine featuring layered roofs, with visitors in the background.",train,demo_collection
+IMG_00316,nature,"A river valley featuring dense vegetation, from a wide-angle perspective.",train,demo_field
+IMG_00317,nature,"A river valley featuring rock formations, on an overcast day.",train,demo_field
+IMG_00318,urban,"A public park featuring modern buildings, with visitors in the background.",train,demo_field
+IMG_00319,nature,"A waterfall featuring clear water, in soft morning light.",train,demo_field
+IMG_00320,nature,"A mountain ridge featuring dense vegetation, under a clear sky.",train,demo_field
+IMG_00321,urban,"A bus terminal featuring street lighting, in soft morning light.",test,demo_collection
+IMG_00322,nature,"A coastal cliff featuring rock formations, with visitors in the background.",validation,demo_field
+IMG_00323,nature,"A rice terrace featuring rolling hills, under a clear sky.",train,demo_field
+IMG_00324,nature,"A coastal cliff featuring rock formations, in the late afternoon.",train,demo_archive
+IMG_00325,heritage,"A ornamental statue featuring layered roofs, in the late afternoon.",train,demo_archive
+IMG_00326,nature,"A rice terrace featuring clear water, with visitors in the background.",train,demo_field
+IMG_00327,heritage,"A carved gateway featuring layered roofs, in the late afternoon.",train,demo_field
+IMG_00328,nature,"A rice terrace featuring a distant tree line, from a wide-angle perspective.",train,demo_archive
+IMG_00329,urban,"A bus terminal featuring modern buildings, on an overcast day.",train,demo_field
+IMG_00330,urban,"A office building featuring road markings, in the late afternoon.",train,demo_archive
+IMG_00331,heritage,"A traditional pavilion featuring layered roofs, with visitors in the background.",train,demo_archive
+IMG_00332,nature,"A mountain ridge featuring clear water, in the late afternoon.",train,demo_field
+IMG_00333,urban,"A street market featuring road markings, on an overcast day.",train,demo_collection
+IMG_00334,nature,"A rice terrace featuring rolling hills, under a clear sky.",train,demo_collection
+IMG_00335,heritage,"A brick tower featuring ornamental carvings, on an overcast day.",test,demo_collection
+IMG_00336,urban,"A pedestrian bridge featuring road markings, with visitors in the background.",train,demo_collection
+IMG_00337,urban,"A office building featuring pedestrian pathways, in the late afternoon.",train,demo_collection
+IMG_00338,nature,"A mangrove forest featuring rock formations, from a wide-angle perspective.",train,demo_collection
+IMG_00339,urban,"A city square featuring street lighting, under a clear sky.",train,demo_field
+IMG_00340,heritage,"A carved gateway featuring a paved courtyard, in the late afternoon.",test,demo_field
+IMG_00341,urban,"A pedestrian bridge featuring street lighting, in the late afternoon.",train,demo_field
+IMG_00342,urban,"A residential street featuring road markings, with visitors in the background.",train,demo_archive
+IMG_00343,nature,"A lake featuring a distant tree line, on an overcast day.",train,demo_collection
+IMG_00344,nature,"A rice terrace featuring a distant tree line, with visitors in the background.",train,demo_archive
+IMG_00345,heritage,"A ancient shrine featuring decorative pillars, on an overcast day.",test,demo_collection
+IMG_00346,heritage,"A ornamental statue featuring layered roofs, with visitors in the background.",train,demo_collection
+IMG_00347,heritage,"A historic monument featuring ornamental carvings, from a wide-angle perspective.",train,demo_field
+IMG_00348,urban,"A railway station featuring modern buildings, under a clear sky.",train,demo_collection
+IMG_00349,heritage,"A ornamental statue featuring layered roofs, from a wide-angle perspective.",train,demo_archive
+IMG_00350,urban,"A street market featuring road markings, from a wide-angle perspective.",train,demo_archive
+IMG_00351,nature,"A coastal cliff featuring rock formations, under a clear sky.",train,demo_collection
+IMG_00352,heritage,"A carved gateway featuring carved stone reliefs, under a clear sky.",train,demo_collection
+IMG_00353,nature,"A mountain ridge featuring dense vegetation, in the late afternoon.",validation,demo_archive
+IMG_00354,nature,"A river valley featuring rolling hills, from a wide-angle perspective.",train,demo_field
+IMG_00355,heritage,"A stone temple featuring carved stone reliefs, from a wide-angle perspective.",train,demo_collection
+IMG_00356,nature,"A forest trail featuring rock formations, with visitors in the background.",test,demo_archive
+IMG_00357,urban,"A pedestrian bridge featuring public seating, with visitors in the background.",train,demo_collection
+IMG_00358,urban,"A street market featuring pedestrian pathways, under a clear sky.",train,demo_collection
+IMG_00359,heritage,"A heritage museum featuring layered roofs, with visitors in the background.",validation,demo_collection
+IMG_00360,nature,"A mountain ridge featuring a distant tree line, with visitors in the background.",train,demo_archive
+IMG_00361,heritage,"A ornamental statue featuring layered roofs, from a wide-angle perspective.",train,demo_collection
+IMG_00362,heritage,"A ancient shrine featuring ornamental carvings, from a wide-angle perspective.",test,demo_archive
+IMG_00363,nature,"A mangrove forest featuring rolling hills, in the late afternoon.",train,demo_field
+IMG_00364,nature,"A mountain ridge featuring rock formations, with visitors in the background.",train,demo_archive
+IMG_00365,heritage,"A brick tower featuring decorative pillars, with visitors in the background.",test,demo_field
+IMG_00366,heritage,"A stone temple featuring layered roofs, from a wide-angle perspective.",train,demo_archive
+IMG_00367,heritage,"A historic monument featuring a paved courtyard, on an overcast day.",train,demo_collection
+IMG_00368,nature,"A rice terrace featuring dense vegetation, from a wide-angle perspective.",validation,demo_field
+IMG_00369,heritage,"A carved gateway featuring decorative pillars, in soft morning light.",train,demo_field
+IMG_00370,nature,"A lake featuring rolling hills, from a wide-angle perspective.",train,demo_field
+IMG_00371,urban,"A office building featuring street lighting, from a wide-angle perspective.",test,demo_archive
+IMG_00372,nature,"A lake featuring dense vegetation, in the late afternoon.",train,demo_collection
+IMG_00373,urban,"A office building featuring road markings, in the late afternoon.",train,demo_field
+IMG_00374,urban,"A residential street featuring pedestrian pathways, from a wide-angle perspective.",train,demo_collection
+IMG_00375,nature,"A river valley featuring dense vegetation, with visitors in the background.",train,demo_field
+IMG_00376,nature,"A forest trail featuring a distant tree line, with visitors in the background.",train,demo_field
+IMG_00377,nature,"A mangrove forest featuring clear water, under a clear sky.",test,demo_collection
+IMG_00378,heritage,"A brick tower featuring layered roofs, from a wide-angle perspective.",train,demo_archive
+IMG_00379,urban,"A city square featuring public seating, under a clear sky.",train,demo_archive
+IMG_00380,urban,"A bus terminal featuring modern buildings, with visitors in the background.",train,demo_field
+IMG_00381,heritage,"A traditional pavilion featuring layered roofs, under a clear sky.",train,demo_collection
+IMG_00382,heritage,"A traditional pavilion featuring decorative pillars, under a clear sky.",test,demo_field
+IMG_00383,nature,"A mangrove forest featuring a distant tree line, with visitors in the background.",test,demo_archive
+IMG_00384,nature,"A mountain ridge featuring clear water, in soft morning light.",validation,demo_collection
+IMG_00385,urban,"A pedestrian bridge featuring public seating, in the late afternoon.",test,demo_archive
+IMG_00386,heritage,"A historic monument featuring carved stone reliefs, in the late afternoon.",train,demo_collection
+IMG_00387,nature,"A forest trail featuring rock formations, from a wide-angle perspective.",train,demo_field
+IMG_00388,heritage,"A carved gateway featuring carved stone reliefs, in soft morning light.",train,demo_field
+IMG_00389,heritage,"A heritage museum featuring ornamental carvings, in the late afternoon.",test,demo_field
+IMG_00390,heritage,"A traditional pavilion featuring ornamental carvings, in soft morning light.",train,demo_field
+IMG_00391,heritage,"A traditional pavilion featuring a paved courtyard, in the late afternoon.",train,demo_field
+IMG_00392,urban,"A bus terminal featuring road markings, on an overcast day.",train,demo_field
+IMG_00393,heritage,"A brick tower featuring decorative pillars, in the late afternoon.",train,demo_archive
+IMG_00394,heritage,"A traditional pavilion featuring a paved courtyard, under a clear sky.",train,demo_field
+IMG_00395,nature,"A mountain ridge featuring rolling hills, in soft morning light.",train,demo_field
+IMG_00396,nature,"A river valley featuring clear water, under a clear sky.",train,demo_archive
+IMG_00397,heritage,"A brick tower featuring ornamental carvings, in the late afternoon.",train,demo_archive
+IMG_00398,heritage,"A carved gateway featuring a paved courtyard, in soft morning light.",test,demo_field
+IMG_00399,heritage,"A stone temple featuring decorative pillars, in soft morning light.",validation,demo_archive
+IMG_00400,nature,"A river valley featuring rock formations, from a wide-angle perspective.",train,demo_archive
+IMG_00401,heritage,"A carved gateway featuring ornamental carvings, on an overcast day.",test,demo_field
+IMG_00402,nature,"A lake featuring clear water, on an overcast day.",train,demo_field
+IMG_00403,nature,"A river valley featuring clear water, in soft morning light.",train,demo_field
+IMG_00404,heritage,"A carved gateway featuring decorative pillars, under a clear sky.",train,demo_collection
+IMG_00405,nature,"A mangrove forest featuring clear water, in soft morning light.",train,demo_archive
+IMG_00406,heritage,"A carved gateway featuring a paved courtyard, in the late afternoon.",train,demo_collection
+IMG_00407,heritage,"A ornamental statue featuring a paved courtyard, with visitors in the background.",train,demo_field
+IMG_00408,heritage,"A ornamental statue featuring decorative pillars, in the late afternoon.",validation,demo_archive
+IMG_00409,nature,"A waterfall featuring dense vegetation, under a clear sky.",train,demo_collection
+IMG_00410,heritage,"A traditional pavilion featuring carved stone reliefs, in soft morning light.",train,demo_field
+IMG_00411,heritage,"A ornamental statue featuring a paved courtyard, under a clear sky.",train,demo_collection
+IMG_00412,nature,"A forest trail featuring a distant tree line, from a wide-angle perspective.",train,demo_field
+IMG_00413,heritage,"A brick tower featuring decorative pillars, under a clear sky.",validation,demo_collection
+IMG_00414,heritage,"A carved gateway featuring ornamental carvings, in the late afternoon.",train,demo_field
+IMG_00415,heritage,"A brick tower featuring carved stone reliefs, on an overcast day.",validation,demo_field
+IMG_00416,nature,"A coastal cliff featuring clear water, from a wide-angle perspective.",test,demo_archive
+IMG_00417,nature,"A forest trail featuring dense vegetation, with visitors in the background.",train,demo_collection
+IMG_00418,nature,"A forest trail featuring rock formations, under a clear sky.",train,demo_field
+IMG_00419,nature,"A lake featuring a distant tree line, under a clear sky.",test,demo_archive
+IMG_00420,heritage,"A ornamental statue featuring layered roofs, under a clear sky.",validation,demo_collection
+IMG_00421,urban,"A pedestrian bridge featuring street lighting, on an overcast day.",train,demo_archive
+IMG_00422,nature,"A mangrove forest featuring dense vegetation, on an overcast day.",train,demo_archive
+IMG_00423,nature,"A mangrove forest featuring a distant tree line, on an overcast day.",train,demo_collection
+IMG_00424,heritage,"A historic monument featuring ornamental carvings, from a wide-angle perspective.",validation,demo_archive
+IMG_00425,heritage,"A carved gateway featuring carved stone reliefs, on an overcast day.",train,demo_collection
+IMG_00426,urban,"A bus terminal featuring modern buildings, under a clear sky.",train,demo_field
+IMG_00427,nature,"A lake featuring a distant tree line, with visitors in the background.",train,demo_collection
+IMG_00428,nature,"A mangrove forest featuring dense vegetation, in the late afternoon.",train,demo_archive
+IMG_00429,nature,"A waterfall featuring clear water, in soft morning light.",train,demo_collection
+IMG_00430,heritage,"A brick tower featuring layered roofs, on an overcast day.",train,demo_archive
+IMG_00431,urban,"A residential street featuring modern buildings, on an overcast day.",train,demo_archive
+IMG_00432,heritage,"A ornamental statue featuring ornamental carvings, in the late afternoon.",train,demo_archive
+IMG_00433,heritage,"A heritage museum featuring ornamental carvings, under a clear sky.",train,demo_field
+IMG_00434,urban,"A pedestrian bridge featuring modern buildings, with visitors in the background.",train,demo_archive
+IMG_00435,nature,"A coastal cliff featuring a distant tree line, in the late afternoon.",train,demo_field
+IMG_00436,heritage,"A ancient shrine featuring layered roofs, on an overcast day.",train,demo_archive
+IMG_00437,heritage,"A ancient shrine featuring a paved courtyard, on an overcast day.",train,demo_archive
+IMG_00438,heritage,"A carved gateway featuring a paved courtyard, in the late afternoon.",train,demo_field
+IMG_00439,heritage,"A ancient shrine featuring carved stone reliefs, with visitors in the background.",train,demo_collection
+IMG_00440,heritage,"A heritage museum featuring a paved courtyard, on an overcast day.",train,demo_collection
+IMG_00441,urban,"A railway station featuring modern buildings, on an overcast day.",train,demo_collection
+IMG_00442,heritage,"A heritage museum featuring decorative pillars, with visitors in the background.",validation,demo_field
+IMG_00443,nature,"A river valley featuring a distant tree line, in soft morning light.",train,demo_field
+IMG_00444,urban,"A bus terminal featuring modern buildings, under a clear sky.",validation,demo_archive
+IMG_00445,nature,"A mountain ridge featuring a distant tree line, under a clear sky.",validation,demo_field
+IMG_00446,urban,"A office building featuring public seating, on an overcast day.",test,demo_archive
+IMG_00447,urban,"A bus terminal featuring public seating, in soft morning light.",train,demo_archive
+IMG_00448,heritage,"A traditional pavilion featuring a paved courtyard, with visitors in the background.",train,demo_collection
+IMG_00449,nature,"A mangrove forest featuring a distant tree line, in the late afternoon.",validation,demo_collection
+IMG_00450,nature,"A forest trail featuring clear water, from a wide-angle perspective.",test,demo_collection
+IMG_00451,nature,"A waterfall featuring dense vegetation, in soft morning light.",train,demo_field
+IMG_00452,heritage,"A stone temple featuring ornamental carvings, from a wide-angle perspective.",train,demo_field
+IMG_00453,urban,"A public park featuring public seating, under a clear sky.",train,demo_field
+IMG_00454,heritage,"A carved gateway featuring a paved courtyard, on an overcast day.",train,demo_collection
+IMG_00455,nature,"A mountain ridge featuring clear water, under a clear sky.",train,demo_field
+IMG_00456,nature,"A waterfall featuring dense vegetation, from a wide-angle perspective.",train,demo_field
+IMG_00457,heritage,"A carved gateway featuring ornamental carvings, with visitors in the background.",train,demo_archive
+IMG_00458,nature,"A river valley featuring clear water, under a clear sky.",train,demo_collection
+IMG_00459,heritage,"A heritage museum featuring carved stone reliefs, from a wide-angle perspective.",test,demo_collection
+IMG_00460,heritage,"A traditional pavilion featuring ornamental carvings, in soft morning light.",train,demo_field
+IMG_00461,urban,"A office building featuring public seating, from a wide-angle perspective.",train,demo_collection
+IMG_00462,nature,"A mangrove forest featuring dense vegetation, from a wide-angle perspective.",train,demo_archive
+IMG_00463,nature,"A mangrove forest featuring rolling hills, under a clear sky.",test,demo_archive
+IMG_00464,heritage,"A historic monument featuring ornamental carvings, under a clear sky.",test,demo_collection
+IMG_00465,heritage,"A heritage museum featuring decorative pillars, with visitors in the background.",train,demo_collection
+IMG_00466,urban,"A public park featuring road markings, with visitors in the background.",train,demo_collection
+IMG_00467,heritage,"A heritage museum featuring a paved courtyard, in the late afternoon.",train,demo_collection
+IMG_00468,nature,"A rice terrace featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00469,heritage,"A carved gateway featuring layered roofs, under a clear sky.",train,demo_collection
+IMG_00470,heritage,"A brick tower featuring a paved courtyard, in the late afternoon.",train,demo_field
+IMG_00471,nature,"A river valley featuring a distant tree line, from a wide-angle perspective.",validation,demo_archive
+IMG_00472,nature,"A river valley featuring clear water, in soft morning light.",train,demo_field
+IMG_00473,nature,"A lake featuring dense vegetation, with visitors in the background.",train,demo_field
+IMG_00474,urban,"A residential street featuring public seating, from a wide-angle perspective.",train,demo_collection
+IMG_00475,urban,"A residential street featuring street lighting, under a clear sky.",train,demo_archive
+IMG_00476,heritage,"A ancient shrine featuring decorative pillars, in the late afternoon.",train,demo_field
+IMG_00477,nature,"A river valley featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00478,heritage,"A heritage museum featuring ornamental carvings, under a clear sky.",test,demo_field
+IMG_00479,nature,"A mangrove forest featuring dense vegetation, from a wide-angle perspective.",test,demo_archive
+IMG_00480,heritage,"A stone temple featuring a paved courtyard, on an overcast day.",train,demo_archive
+IMG_00481,nature,"A waterfall featuring rock formations, in soft morning light.",test,demo_collection
+IMG_00482,nature,"A mangrove forest featuring rock formations, in the late afternoon.",train,demo_archive
+IMG_00483,urban,"A pedestrian bridge featuring road markings, on an overcast day.",train,demo_collection
+IMG_00484,nature,"A lake featuring clear water, on an overcast day.",train,demo_collection
+IMG_00485,urban,"A city square featuring street lighting, with visitors in the background.",validation,demo_field
+IMG_00486,urban,"A railway station featuring street lighting, in soft morning light.",train,demo_field
+IMG_00487,urban,"A bus terminal featuring public seating, in soft morning light.",train,demo_field
+IMG_00488,nature,"A mangrove forest featuring rolling hills, under a clear sky.",train,demo_archive
+IMG_00489,nature,"A rice terrace featuring clear water, with visitors in the background.",validation,demo_field
+IMG_00490,nature,"A waterfall featuring rolling hills, from a wide-angle perspective.",train,demo_field
+IMG_00491,urban,"A bus terminal featuring street lighting, with visitors in the background.",test,demo_field
+IMG_00492,heritage,"A ancient shrine featuring layered roofs, in the late afternoon.",train,demo_collection
+IMG_00493,urban,"A public park featuring pedestrian pathways, under a clear sky.",train,demo_field
+IMG_00494,heritage,"A traditional pavilion featuring a paved courtyard, with visitors in the background.",train,demo_field
+IMG_00495,heritage,"A traditional pavilion featuring layered roofs, in soft morning light.",test,demo_field
+IMG_00496,heritage,"A heritage museum featuring layered roofs, under a clear sky.",train,demo_collection
+IMG_00497,heritage,"A brick tower featuring layered roofs, from a wide-angle perspective.",train,demo_archive
+IMG_00498,nature,"A waterfall featuring dense vegetation, under a clear sky.",train,demo_archive
+IMG_00499,heritage,"A carved gateway featuring ornamental carvings, from a wide-angle perspective.",train,demo_archive
+IMG_00500,nature,"A waterfall featuring rolling hills, from a wide-angle perspective.",train,demo_archive
+IMG_00501,heritage,"A historic monument featuring carved stone reliefs, under a clear sky.",train,demo_field
+IMG_00502,heritage,"A traditional pavilion featuring decorative pillars, under a clear sky.",train,demo_archive
+IMG_00503,nature,"A mountain ridge featuring rolling hills, on an overcast day.",test,demo_collection
+IMG_00504,nature,"A mangrove forest featuring a distant tree line, from a wide-angle perspective.",train,demo_archive
+IMG_00505,heritage,"A historic monument featuring decorative pillars, under a clear sky.",train,demo_field
+IMG_00506,heritage,"A brick tower featuring layered roofs, in soft morning light.",train,demo_collection
+IMG_00507,heritage,"A ancient shrine featuring carved stone reliefs, from a wide-angle perspective.",test,demo_archive
+IMG_00508,nature,"A coastal cliff featuring rolling hills, on an overcast day.",train,demo_archive
+IMG_00509,nature,"A waterfall featuring rock formations, with visitors in the background.",train,demo_archive
+IMG_00510,nature,"A forest trail featuring clear water, on an overcast day.",train,demo_collection
+IMG_00511,nature,"A mountain ridge featuring rolling hills, under a clear sky.",train,demo_archive
+IMG_00512,heritage,"A carved gateway featuring carved stone reliefs, under a clear sky.",validation,demo_field
+IMG_00513,nature,"A mangrove forest featuring rolling hills, from a wide-angle perspective.",train,demo_collection
+IMG_00514,nature,"A mountain ridge featuring clear water, under a clear sky.",train,demo_collection
+IMG_00515,urban,"A railway station featuring road markings, on an overcast day.",train,demo_collection
+IMG_00516,urban,"A city square featuring modern buildings, from a wide-angle perspective.",train,demo_archive
+IMG_00517,heritage,"A historic monument featuring a paved courtyard, under a clear sky.",train,demo_collection
+IMG_00518,heritage,"A traditional pavilion featuring carved stone reliefs, under a clear sky.",test,demo_collection
+IMG_00519,heritage,"A ornamental statue featuring layered roofs, in the late afternoon.",train,demo_collection
+IMG_00520,heritage,"A heritage museum featuring decorative pillars, from a wide-angle perspective.",test,demo_field
+IMG_00521,nature,"A waterfall featuring dense vegetation, on an overcast day.",test,demo_field
+IMG_00522,nature,"A rice terrace featuring a distant tree line, from a wide-angle perspective.",train,demo_field
+IMG_00523,nature,"A forest trail featuring rolling hills, in the late afternoon.",train,demo_archive
+IMG_00524,heritage,"A historic monument featuring ornamental carvings, from a wide-angle perspective.",test,demo_archive
+IMG_00525,nature,"A forest trail featuring dense vegetation, under a clear sky.",train,demo_field
+IMG_00526,heritage,"A traditional pavilion featuring decorative pillars, under a clear sky.",train,demo_collection
+IMG_00527,nature,"A mangrove forest featuring rock formations, on an overcast day.",train,demo_collection
+IMG_00528,heritage,"A historic monument featuring ornamental carvings, on an overcast day.",train,demo_collection
+IMG_00529,urban,"A railway station featuring street lighting, in the late afternoon.",validation,demo_field
+IMG_00530,heritage,"A ornamental statue featuring layered roofs, on an overcast day.",train,demo_collection
+IMG_00531,nature,"A lake featuring rock formations, on an overcast day.",train,demo_field
+IMG_00532,nature,"A coastal cliff featuring rolling hills, on an overcast day.",train,demo_field
+IMG_00533,urban,"A office building featuring road markings, in soft morning light.",train,demo_field
+IMG_00534,heritage,"A heritage museum featuring carved stone reliefs, on an overcast day.",train,demo_collection
+IMG_00535,heritage,"A ancient shrine featuring carved stone reliefs, in soft morning light.",train,demo_archive
+IMG_00536,nature,"A forest trail featuring rock formations, from a wide-angle perspective.",train,demo_archive
+IMG_00537,urban,"A bus terminal featuring modern buildings, with visitors in the background.",validation,demo_archive
+IMG_00538,nature,"A mountain ridge featuring rolling hills, under a clear sky.",train,demo_archive
+IMG_00539,nature,"A mountain ridge featuring rock formations, on an overcast day.",train,demo_field
+IMG_00540,urban,"A bus terminal featuring modern buildings, on an overcast day.",train,demo_archive
+IMG_00541,heritage,"A carved gateway featuring decorative pillars, in the late afternoon.",train,demo_archive
+IMG_00542,heritage,"A ornamental statue featuring layered roofs, with visitors in the background.",train,demo_field
+IMG_00543,urban,"A office building featuring public seating, on an overcast day.",train,demo_archive
+IMG_00544,heritage,"A ancient shrine featuring ornamental carvings, under a clear sky.",train,demo_field
+IMG_00545,heritage,"A carved gateway featuring layered roofs, with visitors in the background.",train,demo_collection
+IMG_00546,heritage,"A traditional pavilion featuring carved stone reliefs, with visitors in the background.",test,demo_collection
+IMG_00547,nature,"A coastal cliff featuring dense vegetation, with visitors in the background.",train,demo_archive
+IMG_00548,heritage,"A stone temple featuring decorative pillars, in soft morning light.",train,demo_field
+IMG_00549,heritage,"A historic monument featuring ornamental carvings, in the late afternoon.",train,demo_archive
+IMG_00550,heritage,"A historic monument featuring decorative pillars, from a wide-angle perspective.",train,demo_archive
+IMG_00551,heritage,"A heritage museum featuring carved stone reliefs, under a clear sky.",validation,demo_archive
+IMG_00552,heritage,"A brick tower featuring a paved courtyard, with visitors in the background.",train,demo_collection
+IMG_00553,nature,"A lake featuring rock formations, in soft morning light.",train,demo_field
+IMG_00554,urban,"A pedestrian bridge featuring road markings, in the late afternoon.",train,demo_collection
+IMG_00555,heritage,"A brick tower featuring ornamental carvings, with visitors in the background.",train,demo_field
+IMG_00556,heritage,"A brick tower featuring decorative pillars, from a wide-angle perspective.",test,demo_collection
+IMG_00557,heritage,"A stone temple featuring a paved courtyard, from a wide-angle perspective.",train,demo_collection
+IMG_00558,urban,"A public park featuring road markings, in the late afternoon.",train,demo_field
+IMG_00559,heritage,"A heritage museum featuring ornamental carvings, in soft morning light.",train,demo_field
+IMG_00560,heritage,"A ornamental statue featuring ornamental carvings, on an overcast day.",test,demo_archive
+IMG_00561,urban,"A city square featuring street lighting, from a wide-angle perspective.",train,demo_collection
+IMG_00562,urban,"A pedestrian bridge featuring street lighting, in the late afternoon.",test,demo_field
+IMG_00563,heritage,"A traditional pavilion featuring decorative pillars, in soft morning light.",train,demo_collection
+IMG_00564,nature,"A forest trail featuring clear water, in the late afternoon.",train,demo_collection
+IMG_00565,urban,"A residential street featuring road markings, on an overcast day.",train,demo_archive
+IMG_00566,heritage,"A carved gateway featuring ornamental carvings, in soft morning light.",train,demo_field
+IMG_00567,heritage,"A carved gateway featuring decorative pillars, on an overcast day.",test,demo_field
+IMG_00568,heritage,"A traditional pavilion featuring ornamental carvings, from a wide-angle perspective.",validation,demo_archive
+IMG_00569,urban,"A public park featuring pedestrian pathways, on an overcast day.",test,demo_collection
+IMG_00570,heritage,"A historic monument featuring layered roofs, on an overcast day.",train,demo_archive
+IMG_00571,nature,"A mangrove forest featuring rolling hills, from a wide-angle perspective.",train,demo_collection
+IMG_00572,urban,"A public park featuring street lighting, from a wide-angle perspective.",train,demo_archive
+IMG_00573,heritage,"A ancient shrine featuring decorative pillars, in soft morning light.",test,demo_collection
+IMG_00574,urban,"A bus terminal featuring road markings, under a clear sky.",train,demo_field
+IMG_00575,urban,"A office building featuring road markings, under a clear sky.",validation,demo_archive
+IMG_00576,heritage,"A historic monument featuring decorative pillars, on an overcast day.",validation,demo_archive
+IMG_00577,nature,"A waterfall featuring clear water, with visitors in the background.",train,demo_archive
+IMG_00578,heritage,"A historic monument featuring layered roofs, on an overcast day.",test,demo_collection
+IMG_00579,heritage,"A brick tower featuring a paved courtyard, from a wide-angle perspective.",train,demo_archive
+IMG_00580,urban,"A residential street featuring public seating, on an overcast day.",train,demo_archive
+IMG_00581,urban,"A office building featuring street lighting, with visitors in the background.",train,demo_archive
+IMG_00582,heritage,"A heritage museum featuring layered roofs, under a clear sky.",train,demo_archive
+IMG_00583,urban,"A railway station featuring pedestrian pathways, in the late afternoon.",validation,demo_archive
+IMG_00584,heritage,"A ornamental statue featuring carved stone reliefs, with visitors in the background.",validation,demo_archive
+IMG_00585,nature,"A mangrove forest featuring rock formations, under a clear sky.",train,demo_archive
+IMG_00586,urban,"A bus terminal featuring road markings, from a wide-angle perspective.",validation,demo_collection
+IMG_00587,heritage,"A ancient shrine featuring layered roofs, in soft morning light.",train,demo_field
+IMG_00588,nature,"A river valley featuring rock formations, under a clear sky.",train,demo_field
+IMG_00589,heritage,"A ornamental statue featuring decorative pillars, under a clear sky.",train,demo_archive
+IMG_00590,nature,"A waterfall featuring rolling hills, under a clear sky.",train,demo_field
+IMG_00591,nature,"A rice terrace featuring dense vegetation, from a wide-angle perspective.",train,demo_archive
+IMG_00592,heritage,"A brick tower featuring layered roofs, in soft morning light.",train,demo_field
+IMG_00593,nature,"A rice terrace featuring rock formations, on an overcast day.",train,demo_archive
+IMG_00594,urban,"A city square featuring pedestrian pathways, from a wide-angle perspective.",train,demo_collection
+IMG_00595,nature,"A coastal cliff featuring a distant tree line, under a clear sky.",test,demo_collection
+IMG_00596,nature,"A river valley featuring a distant tree line, in soft morning light.",train,demo_archive
+IMG_00597,heritage,"A stone temple featuring ornamental carvings, in the late afternoon.",validation,demo_collection
+IMG_00598,nature,"A mountain ridge featuring dense vegetation, with visitors in the background.",train,demo_archive
+IMG_00599,urban,"A office building featuring street lighting, under a clear sky.",train,demo_collection
+IMG_00600,nature,"A mountain ridge featuring a distant tree line, on an overcast day.",train,demo_collection
+IMG_00601,urban,"A city square featuring pedestrian pathways, with visitors in the background.",train,demo_collection
+IMG_00602,heritage,"A ancient shrine featuring ornamental carvings, with visitors in the background.",validation,demo_archive
+IMG_00603,urban,"A bus terminal featuring pedestrian pathways, with visitors in the background.",train,demo_collection
+IMG_00604,nature,"A waterfall featuring dense vegetation, in the late afternoon.",test,demo_field
+IMG_00605,urban,"A public park featuring public seating, on an overcast day.",train,demo_field
+IMG_00606,nature,"A river valley featuring dense vegetation, in soft morning light.",train,demo_archive
+IMG_00607,nature,"A mangrove forest featuring dense vegetation, with visitors in the background.",test,demo_field
+IMG_00608,nature,"A forest trail featuring rolling hills, on an overcast day.",test,demo_archive
+IMG_00609,heritage,"A ancient shrine featuring layered roofs, on an overcast day.",test,demo_collection
+IMG_00610,nature,"A coastal cliff featuring rock formations, on an overcast day.",validation,demo_field
+IMG_00611,urban,"A public park featuring modern buildings, from a wide-angle perspective.",train,demo_collection
+IMG_00612,heritage,"A ornamental statue featuring decorative pillars, with visitors in the background.",test,demo_collection
+IMG_00613,urban,"A pedestrian bridge featuring road markings, in soft morning light.",train,demo_collection
+IMG_00614,nature,"A mountain ridge featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00615,urban,"A office building featuring pedestrian pathways, in soft morning light.",train,demo_archive
+IMG_00616,urban,"A office building featuring modern buildings, on an overcast day.",test,demo_collection
+IMG_00617,heritage,"A historic monument featuring carved stone reliefs, in soft morning light.",train,demo_collection
+IMG_00618,nature,"A river valley featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00619,urban,"A street market featuring pedestrian pathways, on an overcast day.",train,demo_archive
+IMG_00620,heritage,"A carved gateway featuring decorative pillars, from a wide-angle perspective.",train,demo_archive
+IMG_00621,heritage,"A brick tower featuring ornamental carvings, under a clear sky.",test,demo_collection
+IMG_00622,heritage,"A traditional pavilion featuring decorative pillars, in the late afternoon.",test,demo_archive
+IMG_00623,heritage,"A ancient shrine featuring layered roofs, with visitors in the background.",test,demo_field
+IMG_00624,nature,"A coastal cliff featuring rolling hills, on an overcast day.",train,demo_collection
+IMG_00625,heritage,"A historic monument featuring carved stone reliefs, in the late afternoon.",validation,demo_field
+IMG_00626,nature,"A rice terrace featuring clear water, from a wide-angle perspective.",train,demo_archive
+IMG_00627,heritage,"A ancient shrine featuring layered roofs, on an overcast day.",train,demo_collection
+IMG_00628,urban,"A street market featuring street lighting, in soft morning light.",train,demo_archive
+IMG_00629,urban,"A bus terminal featuring modern buildings, from a wide-angle perspective.",train,demo_archive
+IMG_00630,nature,"A rice terrace featuring clear water, with visitors in the background.",train,demo_collection
+IMG_00631,heritage,"A carved gateway featuring layered roofs, from a wide-angle perspective.",test,demo_collection
+IMG_00632,nature,"A river valley featuring clear water, in the late afternoon.",train,demo_archive
+IMG_00633,urban,"A railway station featuring modern buildings, under a clear sky.",train,demo_collection
+IMG_00634,heritage,"A traditional pavilion featuring layered roofs, from a wide-angle perspective.",train,demo_field
+IMG_00635,heritage,"A ancient shrine featuring a paved courtyard, on an overcast day.",train,demo_collection
+IMG_00636,heritage,"A historic monument featuring a paved courtyard, under a clear sky.",test,demo_collection
+IMG_00637,nature,"A waterfall featuring rolling hills, in soft morning light.",train,demo_collection
+IMG_00638,heritage,"A ancient shrine featuring a paved courtyard, under a clear sky.",test,demo_archive
+IMG_00639,heritage,"A carved gateway featuring layered roofs, with visitors in the background.",validation,demo_field
+IMG_00640,heritage,"A traditional pavilion featuring carved stone reliefs, with visitors in the background.",train,demo_archive
+IMG_00641,heritage,"A stone temple featuring carved stone reliefs, with visitors in the background.",train,demo_archive
+IMG_00642,nature,"A mountain ridge featuring rolling hills, under a clear sky.",train,demo_field
+IMG_00643,nature,"A mangrove forest featuring rolling hills, with visitors in the background.",train,demo_archive
+IMG_00644,nature,"A lake featuring dense vegetation, on an overcast day.",test,demo_collection
+IMG_00645,heritage,"A stone temple featuring decorative pillars, in soft morning light.",train,demo_field
+IMG_00646,heritage,"A historic monument featuring a paved courtyard, in the late afternoon.",train,demo_archive
+IMG_00647,heritage,"A stone temple featuring layered roofs, on an overcast day.",train,demo_collection
+IMG_00648,nature,"A lake featuring rolling hills, from a wide-angle perspective.",validation,demo_field
+IMG_00649,urban,"A residential street featuring modern buildings, in soft morning light.",train,demo_field
+IMG_00650,heritage,"A carved gateway featuring decorative pillars, in soft morning light.",test,demo_collection
+IMG_00651,nature,"A waterfall featuring clear water, from a wide-angle perspective.",train,demo_archive
+IMG_00652,heritage,"A ancient shrine featuring ornamental carvings, in the late afternoon.",train,demo_archive
+IMG_00653,nature,"A forest trail featuring dense vegetation, from a wide-angle perspective.",train,demo_field
+IMG_00654,heritage,"A ancient shrine featuring a paved courtyard, from a wide-angle perspective.",train,demo_collection
+IMG_00655,nature,"A forest trail featuring clear water, with visitors in the background.",train,demo_collection
+IMG_00656,nature,"A mountain ridge featuring rolling hills, under a clear sky.",train,demo_collection
+IMG_00657,heritage,"A historic monument featuring carved stone reliefs, with visitors in the background.",train,demo_archive
+IMG_00658,urban,"A office building featuring modern buildings, from a wide-angle perspective.",train,demo_archive
+IMG_00659,heritage,"A ornamental statue featuring decorative pillars, from a wide-angle perspective.",validation,demo_field
+IMG_00660,heritage,"A stone temple featuring carved stone reliefs, under a clear sky.",test,demo_collection
+IMG_00661,nature,"A waterfall featuring a distant tree line, under a clear sky.",test,demo_archive
+IMG_00662,urban,"A office building featuring public seating, on an overcast day.",train,demo_archive
+IMG_00663,heritage,"A traditional pavilion featuring carved stone reliefs, on an overcast day.",train,demo_collection
+IMG_00664,heritage,"A historic monument featuring carved stone reliefs, under a clear sky.",train,demo_archive
+IMG_00665,nature,"A mountain ridge featuring clear water, on an overcast day.",test,demo_collection
+IMG_00666,heritage,"A historic monument featuring layered roofs, on an overcast day.",train,demo_field
+IMG_00667,nature,"A river valley featuring clear water, with visitors in the background.",train,demo_field
+IMG_00668,urban,"A railway station featuring pedestrian pathways, in soft morning light.",train,demo_archive
+IMG_00669,urban,"A railway station featuring pedestrian pathways, with visitors in the background.",validation,demo_field
+IMG_00670,urban,"A residential street featuring street lighting, in the late afternoon.",train,demo_field
+IMG_00671,nature,"A mountain ridge featuring rolling hills, with visitors in the background.",train,demo_field
+IMG_00672,nature,"A waterfall featuring clear water, from a wide-angle perspective.",train,demo_collection
+IMG_00673,urban,"A office building featuring modern buildings, in the late afternoon.",train,demo_collection
+IMG_00674,nature,"A mangrove forest featuring rock formations, with visitors in the background.",train,demo_collection
+IMG_00675,nature,"A mountain ridge featuring a distant tree line, in the late afternoon.",train,demo_collection
+IMG_00676,urban,"A residential street featuring public seating, in soft morning light.",train,demo_field
+IMG_00677,heritage,"A heritage museum featuring layered roofs, under a clear sky.",train,demo_collection
+IMG_00678,nature,"A mangrove forest featuring rock formations, under a clear sky.",train,demo_collection
+IMG_00679,nature,"A river valley featuring rolling hills, on an overcast day.",train,demo_field
+IMG_00680,nature,"A forest trail featuring dense vegetation, with visitors in the background.",train,demo_collection
+IMG_00681,nature,"A waterfall featuring a distant tree line, in the late afternoon.",train,demo_collection
+IMG_00682,nature,"A river valley featuring clear water, on an overcast day.",test,demo_archive
+IMG_00683,urban,"A public park featuring road markings, in the late afternoon.",train,demo_collection
+IMG_00684,nature,"A river valley featuring dense vegetation, under a clear sky.",test,demo_archive
+IMG_00685,heritage,"A heritage museum featuring layered roofs, in the late afternoon.",train,demo_collection
+IMG_00686,heritage,"A traditional pavilion featuring a paved courtyard, in soft morning light.",test,demo_collection
+IMG_00687,nature,"A waterfall featuring clear water, in the late afternoon.",train,demo_archive
+IMG_00688,urban,"A bus terminal featuring street lighting, with visitors in the background.",test,demo_archive
+IMG_00689,nature,"A waterfall featuring rolling hills, under a clear sky.",validation,demo_collection
+IMG_00690,nature,"A river valley featuring rolling hills, from a wide-angle perspective.",train,demo_collection
+IMG_00691,heritage,"A ornamental statue featuring carved stone reliefs, in the late afternoon.",test,demo_collection
+IMG_00692,urban,"A residential street featuring road markings, in soft morning light.",train,demo_archive
+IMG_00693,nature,"A mountain ridge featuring dense vegetation, with visitors in the background.",train,demo_collection
+IMG_00694,urban,"A bus terminal featuring public seating, in the late afternoon.",validation,demo_archive
+IMG_00695,heritage,"A heritage museum featuring layered roofs, with visitors in the background.",test,demo_archive
+IMG_00696,nature,"A rice terrace featuring a distant tree line, on an overcast day.",test,demo_collection
+IMG_00697,nature,"A coastal cliff featuring rock formations, in the late afternoon.",test,demo_collection
+IMG_00698,heritage,"A traditional pavilion featuring decorative pillars, in the late afternoon.",train,demo_collection
+IMG_00699,heritage,"A historic monument featuring layered roofs, in the late afternoon.",train,demo_collection
+IMG_00700,urban,"A bus terminal featuring road markings, on an overcast day.",test,demo_field
+IMG_00701,urban,"A city square featuring pedestrian pathways, with visitors in the background.",train,demo_collection
+IMG_00702,heritage,"A ancient shrine featuring decorative pillars, on an overcast day.",train,demo_archive
+IMG_00703,urban,"A street market featuring street lighting, in the late afternoon.",train,demo_field
+IMG_00704,heritage,"A carved gateway featuring ornamental carvings, with visitors in the background.",train,demo_collection
+IMG_00705,heritage,"A stone temple featuring a paved courtyard, with visitors in the background.",train,demo_collection
+IMG_00706,heritage,"A stone temple featuring carved stone reliefs, from a wide-angle perspective.",train,demo_collection
+IMG_00707,urban,"A residential street featuring street lighting, from a wide-angle perspective.",test,demo_collection
+IMG_00708,heritage,"A carved gateway featuring decorative pillars, on an overcast day.",train,demo_collection
+IMG_00709,heritage,"A traditional pavilion featuring ornamental carvings, under a clear sky.",train,demo_field
+IMG_00710,heritage,"A ancient shrine featuring decorative pillars, in soft morning light.",train,demo_field
+IMG_00711,heritage,"A ornamental statue featuring decorative pillars, under a clear sky.",train,demo_field
+IMG_00712,nature,"A rice terrace featuring rolling hills, in the late afternoon.",train,demo_archive
+IMG_00713,urban,"A public park featuring road markings, in soft morning light.",validation,demo_collection
+IMG_00714,heritage,"A traditional pavilion featuring a paved courtyard, in the late afternoon.",train,demo_archive
+IMG_00715,heritage,"A carved gateway featuring layered roofs, on an overcast day.",train,demo_archive
+IMG_00716,urban,"A residential street featuring road markings, from a wide-angle perspective.",train,demo_collection
+IMG_00717,heritage,"A carved gateway featuring ornamental carvings, in the late afternoon.",train,demo_archive
+IMG_00718,nature,"A lake featuring rolling hills, under a clear sky.",train,demo_collection
+IMG_00719,nature,"A forest trail featuring a distant tree line, on an overcast day.",train,demo_collection
+IMG_00720,nature,"A forest trail featuring clear water, from a wide-angle perspective.",train,demo_collection
+IMG_00721,heritage,"A historic monument featuring decorative pillars, in the late afternoon.",train,demo_collection
+IMG_00722,heritage,"A carved gateway featuring a paved courtyard, under a clear sky.",train,demo_collection
+IMG_00723,urban,"A bus terminal featuring pedestrian pathways, from a wide-angle perspective.",train,demo_archive
+IMG_00724,nature,"A lake featuring dense vegetation, under a clear sky.",train,demo_archive
+IMG_00725,urban,"A city square featuring road markings, in soft morning light.",validation,demo_field
+IMG_00726,heritage,"A brick tower featuring a paved courtyard, on an overcast day.",train,demo_collection
+IMG_00727,heritage,"A stone temple featuring ornamental carvings, under a clear sky.",test,demo_collection
+IMG_00728,heritage,"A historic monument featuring layered roofs, in the late afternoon.",train,demo_collection
+IMG_00729,heritage,"A historic monument featuring layered roofs, with visitors in the background.",train,demo_collection
+IMG_00730,heritage,"A traditional pavilion featuring ornamental carvings, in soft morning light.",train,demo_field
+IMG_00731,urban,"A street market featuring street lighting, on an overcast day.",train,demo_collection
+IMG_00732,nature,"A forest trail featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00733,heritage,"A brick tower featuring ornamental carvings, in the late afternoon.",validation,demo_field
+IMG_00734,heritage,"A heritage museum featuring decorative pillars, with visitors in the background.",validation,demo_collection
+IMG_00735,heritage,"A traditional pavilion featuring decorative pillars, in the late afternoon.",test,demo_archive
+IMG_00736,heritage,"A stone temple featuring ornamental carvings, with visitors in the background.",train,demo_archive
+IMG_00737,heritage,"A historic monument featuring layered roofs, under a clear sky.",train,demo_collection
+IMG_00738,nature,"A lake featuring clear water, in soft morning light.",train,demo_archive
+IMG_00739,heritage,"A historic monument featuring decorative pillars, on an overcast day.",train,demo_field
+IMG_00740,nature,"A rice terrace featuring a distant tree line, in soft morning light.",train,demo_field
+IMG_00741,urban,"A bus terminal featuring street lighting, under a clear sky.",train,demo_archive
+IMG_00742,nature,"A mangrove forest featuring clear water, on an overcast day.",train,demo_collection
+IMG_00743,heritage,"A ornamental statue featuring a paved courtyard, with visitors in the background.",train,demo_field
+IMG_00744,nature,"A waterfall featuring rock formations, from a wide-angle perspective.",train,demo_field
+IMG_00745,urban,"A railway station featuring road markings, in soft morning light.",train,demo_collection
+IMG_00746,heritage,"A historic monument featuring carved stone reliefs, in the late afternoon.",train,demo_collection
+IMG_00747,nature,"A coastal cliff featuring dense vegetation, in the late afternoon.",train,demo_collection
+IMG_00748,nature,"A mountain ridge featuring clear water, with visitors in the background.",train,demo_collection
+IMG_00749,nature,"A rice terrace featuring rock formations, with visitors in the background.",train,demo_archive
+IMG_00750,heritage,"A stone temple featuring decorative pillars, in the late afternoon.",train,demo_collection
+IMG_00751,heritage,"A traditional pavilion featuring decorative pillars, in the late afternoon.",validation,demo_collection
+IMG_00752,urban,"A railway station featuring public seating, on an overcast day.",train,demo_field
+IMG_00753,heritage,"A ancient shrine featuring layered roofs, in soft morning light.",train,demo_archive
+IMG_00754,nature,"A lake featuring rolling hills, with visitors in the background.",validation,demo_archive
+IMG_00755,heritage,"A heritage museum featuring carved stone reliefs, from a wide-angle perspective.",validation,demo_collection
+IMG_00756,urban,"A street market featuring road markings, in the late afternoon.",train,demo_field
+IMG_00757,nature,"A lake featuring a distant tree line, from a wide-angle perspective.",test,demo_archive
+IMG_00758,nature,"A mangrove forest featuring rock formations, in the late afternoon.",train,demo_field
+IMG_00759,nature,"A river valley featuring a distant tree line, under a clear sky.",train,demo_archive
+IMG_00760,nature,"A coastal cliff featuring dense vegetation, in the late afternoon.",train,demo_archive
+IMG_00761,heritage,"A traditional pavilion featuring layered roofs, in the late afternoon.",test,demo_archive
+IMG_00762,nature,"A mangrove forest featuring clear water, from a wide-angle perspective.",train,demo_collection
+IMG_00763,nature,"A coastal cliff featuring a distant tree line, in soft morning light.",train,demo_field
+IMG_00764,heritage,"A stone temple featuring decorative pillars, in the late afternoon.",train,demo_archive
+IMG_00765,nature,"A forest trail featuring a distant tree line, in soft morning light.",train,demo_field
+IMG_00766,urban,"A bus terminal featuring road markings, in the late afternoon.",train,demo_collection
+IMG_00767,nature,"A rice terrace featuring dense vegetation, in soft morning light.",train,demo_field
+IMG_00768,urban,"A railway station featuring street lighting, with visitors in the background.",train,demo_collection
+IMG_00769,urban,"A railway station featuring road markings, from a wide-angle perspective.",train,demo_archive
+IMG_00770,nature,"A lake featuring rolling hills, in the late afternoon.",train,demo_archive
+IMG_00771,heritage,"A traditional pavilion featuring carved stone reliefs, under a clear sky.",train,demo_collection
+IMG_00772,nature,"A mountain ridge featuring a distant tree line, under a clear sky.",train,demo_collection
+IMG_00773,nature,"A waterfall featuring dense vegetation, with visitors in the background.",train,demo_collection
+IMG_00774,nature,"A forest trail featuring rolling hills, in the late afternoon.",train,demo_archive
+IMG_00775,nature,"A mangrove forest featuring rock formations, with visitors in the background.",test,demo_field
+IMG_00776,heritage,"A historic monument featuring a paved courtyard, in soft morning light.",train,demo_archive
+IMG_00777,urban,"A city square featuring modern buildings, in the late afternoon.",test,demo_field
+IMG_00778,heritage,"A stone temple featuring carved stone reliefs, in the late afternoon.",train,demo_collection
+IMG_00779,heritage,"A carved gateway featuring layered roofs, with visitors in the background.",train,demo_archive
+IMG_00780,nature,"A rice terrace featuring clear water, in the late afternoon.",train,demo_field
+IMG_00781,nature,"A mangrove forest featuring rock formations, with visitors in the background.",train,demo_collection
+IMG_00782,nature,"A lake featuring a distant tree line, in the late afternoon.",train,demo_field
+IMG_00783,nature,"A mangrove forest featuring rock formations, from a wide-angle perspective.",train,demo_archive
+IMG_00784,nature,"A mountain ridge featuring dense vegetation, in soft morning light.",train,demo_field
+IMG_00785,urban,"A pedestrian bridge featuring street lighting, with visitors in the background.",validation,demo_archive
+IMG_00786,urban,"A railway station featuring public seating, in the late afternoon.",train,demo_archive
+IMG_00787,heritage,"A heritage museum featuring carved stone reliefs, in the late afternoon.",train,demo_field
+IMG_00788,urban,"A bus terminal featuring road markings, from a wide-angle perspective.",train,demo_collection
+IMG_00789,urban,"A pedestrian bridge featuring street lighting, from a wide-angle perspective.",train,demo_archive
+IMG_00790,heritage,"A ancient shrine featuring decorative pillars, under a clear sky.",test,demo_collection
+IMG_00791,nature,"A coastal cliff featuring a distant tree line, in soft morning light.",train,demo_field
+IMG_00792,heritage,"A stone temple featuring decorative pillars, under a clear sky.",validation,demo_field
+IMG_00793,heritage,"A brick tower featuring a paved courtyard, in the late afternoon.",train,demo_archive
+IMG_00794,nature,"A waterfall featuring dense vegetation, in the late afternoon.",train,demo_collection
+IMG_00795,urban,"A public park featuring modern buildings, on an overcast day.",train,demo_archive
+IMG_00796,nature,"A mangrove forest featuring a distant tree line, under a clear sky.",train,demo_field
+IMG_00797,nature,"A waterfall featuring a distant tree line, on an overcast day.",train,demo_archive
+IMG_00798,urban,"A street market featuring road markings, in the late afternoon.",train,demo_field
+IMG_00799,urban,"A residential street featuring street lighting, on an overcast day.",validation,demo_field
+IMG_00800,nature,"A forest trail featuring rolling hills, under a clear sky.",train,demo_field
+IMG_00801,nature,"A coastal cliff featuring rock formations, on an overcast day.",train,demo_field
+IMG_00802,nature,"A forest trail featuring clear water, in soft morning light.",train,demo_field
+IMG_00803,nature,"A lake featuring dense vegetation, in the late afternoon.",validation,demo_field
+IMG_00804,heritage,"A carved gateway featuring ornamental carvings, on an overcast day.",train,demo_collection
+IMG_00805,nature,"A coastal cliff featuring rolling hills, from a wide-angle perspective.",train,demo_collection
+IMG_00806,heritage,"A ancient shrine featuring decorative pillars, in soft morning light.",train,demo_archive
+IMG_00807,urban,"A public park featuring street lighting, under a clear sky.",train,demo_archive
+IMG_00808,nature,"A river valley featuring a distant tree line, under a clear sky.",test,demo_collection
+IMG_00809,urban,"A residential street featuring modern buildings, in the late afternoon.",train,demo_collection
+IMG_00810,urban,"A residential street featuring street lighting, in the late afternoon.",train,demo_archive
+IMG_00811,urban,"A railway station featuring pedestrian pathways, in the late afternoon.",test,demo_field
+IMG_00812,urban,"A pedestrian bridge featuring road markings, on an overcast day.",train,demo_collection
+IMG_00813,urban,"A residential street featuring pedestrian pathways, from a wide-angle perspective.",train,demo_field
+IMG_00814,nature,"A forest trail featuring rock formations, with visitors in the background.",train,demo_field
+IMG_00815,heritage,"A ancient shrine featuring decorative pillars, in the late afternoon.",train,demo_field
+IMG_00816,nature,"A lake featuring clear water, in soft morning light.",train,demo_archive
+IMG_00817,nature,"A lake featuring clear water, with visitors in the background.",train,demo_archive
+IMG_00818,nature,"A coastal cliff featuring dense vegetation, from a wide-angle perspective.",train,demo_archive
+IMG_00819,nature,"A mangrove forest featuring rock formations, in soft morning light.",test,demo_collection
+IMG_00820,heritage,"A stone temple featuring decorative pillars, with visitors in the background.",train,demo_collection
+IMG_00821,nature,"A lake featuring rolling hills, on an overcast day.",train,demo_collection
+IMG_00822,heritage,"A historic monument featuring decorative pillars, under a clear sky.",train,demo_field
+IMG_00823,nature,"A waterfall featuring rolling hills, from a wide-angle perspective.",train,demo_field
+IMG_00824,heritage,"A ancient shrine featuring layered roofs, under a clear sky.",train,demo_field
+IMG_00825,urban,"A office building featuring road markings, in the late afternoon.",train,demo_collection
+IMG_00826,heritage,"A ancient shrine featuring layered roofs, on an overcast day.",train,demo_field
+IMG_00827,urban,"A residential street featuring pedestrian pathways, with visitors in the background.",train,demo_field
+IMG_00828,nature,"A mountain ridge featuring rock formations, from a wide-angle perspective.",test,demo_field
+IMG_00829,nature,"A mangrove forest featuring dense vegetation, under a clear sky.",train,demo_archive
+IMG_00830,heritage,"A ancient shrine featuring layered roofs, in the late afternoon.",train,demo_field
+IMG_00831,urban,"A public park featuring road markings, in the late afternoon.",validation,demo_field
+IMG_00832,heritage,"A stone temple featuring decorative pillars, from a wide-angle perspective.",train,demo_field
+IMG_00833,urban,"A city square featuring street lighting, in soft morning light.",train,demo_archive
+IMG_00834,heritage,"A ornamental statue featuring ornamental carvings, under a clear sky.",train,demo_field
+IMG_00835,nature,"A waterfall featuring dense vegetation, on an overcast day.",train,demo_archive
+IMG_00836,nature,"A mangrove forest featuring clear water, in soft morning light.",train,demo_field
+IMG_00837,nature,"A mountain ridge featuring rock formations, in the late afternoon.",test,demo_archive
+IMG_00838,heritage,"A heritage museum featuring layered roofs, with visitors in the background.",train,demo_collection
+IMG_00839,urban,"A residential street featuring street lighting, from a wide-angle perspective.",train,demo_collection
+IMG_00840,nature,"A mangrove forest featuring a distant tree line, from a wide-angle perspective.",train,demo_field
+IMG_00841,urban,"A residential street featuring road markings, in soft morning light.",test,demo_field
+IMG_00842,heritage,"A brick tower featuring layered roofs, in soft morning light.",train,demo_archive
+IMG_00843,nature,"A mountain ridge featuring clear water, on an overcast day.",train,demo_archive
+IMG_00844,nature,"A river valley featuring rolling hills, on an overcast day.",train,demo_field
+IMG_00845,urban,"A office building featuring pedestrian pathways, in the late afternoon.",train,demo_field
+IMG_00846,urban,"A bus terminal featuring public seating, in soft morning light.",train,demo_collection
+IMG_00847,nature,"A mangrove forest featuring rock formations, on an overcast day.",train,demo_collection
+IMG_00848,heritage,"A ancient shrine featuring layered roofs, from a wide-angle perspective.",test,demo_field
+IMG_00849,nature,"A waterfall featuring rock formations, in soft morning light.",train,demo_collection
+IMG_00850,nature,"A river valley featuring clear water, from a wide-angle perspective.",train,demo_archive
+IMG_00851,heritage,"A traditional pavilion featuring carved stone reliefs, in the late afternoon.",train,demo_archive
+IMG_00852,heritage,"A traditional pavilion featuring a paved courtyard, from a wide-angle perspective.",train,demo_archive
+IMG_00853,heritage,"A ornamental statue featuring decorative pillars, on an overcast day.",train,demo_field
+IMG_00854,urban,"A residential street featuring pedestrian pathways, on an overcast day.",train,demo_archive
+IMG_00855,heritage,"A brick tower featuring carved stone reliefs, in the late afternoon.",train,demo_archive
+IMG_00856,urban,"A street market featuring public seating, under a clear sky.",train,demo_collection
+IMG_00857,heritage,"A ornamental statue featuring decorative pillars, from a wide-angle perspective.",validation,demo_archive
+IMG_00858,nature,"A waterfall featuring a distant tree line, from a wide-angle perspective.",validation,demo_field
+IMG_00859,heritage,"A ancient shrine featuring layered roofs, in soft morning light.",train,demo_archive
+IMG_00860,nature,"A waterfall featuring clear water, with visitors in the background.",train,demo_archive
+IMG_00861,heritage,"A stone temple featuring decorative pillars, under a clear sky.",train,demo_field
+IMG_00862,heritage,"A traditional pavilion featuring layered roofs, in the late afternoon.",train,demo_archive
+IMG_00863,heritage,"A stone temple featuring ornamental carvings, from a wide-angle perspective.",train,demo_collection
+IMG_00864,heritage,"A historic monument featuring decorative pillars, in soft morning light.",train,demo_collection
+IMG_00865,nature,"A forest trail featuring dense vegetation, on an overcast day.",train,demo_collection
+IMG_00866,nature,"A waterfall featuring rock formations, with visitors in the background.",train,demo_collection
+IMG_00867,urban,"A public park featuring public seating, from a wide-angle perspective.",train,demo_collection
+IMG_00868,heritage,"A traditional pavilion featuring layered roofs, under a clear sky.",train,demo_field
+IMG_00869,nature,"A river valley featuring rock formations, in the late afternoon.",train,demo_field
+IMG_00870,heritage,"A ornamental statue featuring layered roofs, in the late afternoon.",validation,demo_collection
+IMG_00871,heritage,"A traditional pavilion featuring a paved courtyard, on an overcast day.",test,demo_collection
+IMG_00872,heritage,"A stone temple featuring ornamental carvings, with visitors in the background.",test,demo_archive
+IMG_00873,nature,"A lake featuring a distant tree line, in soft morning light.",train,demo_archive
+IMG_00874,nature,"A mangrove forest featuring rock formations, in the late afternoon.",train,demo_collection
+IMG_00875,heritage,"A ancient shrine featuring layered roofs, with visitors in the background.",train,demo_archive
+IMG_00876,heritage,"A historic monument featuring carved stone reliefs, in soft morning light.",train,demo_archive
+IMG_00877,heritage,"A ornamental statue featuring decorative pillars, under a clear sky.",train,demo_collection
+IMG_00878,urban,"A residential street featuring road markings, in the late afternoon.",test,demo_field
+IMG_00879,heritage,"A carved gateway featuring ornamental carvings, from a wide-angle perspective.",train,demo_archive
+IMG_00880,nature,"A waterfall featuring rolling hills, from a wide-angle perspective.",train,demo_collection
+IMG_00881,nature,"A mangrove forest featuring clear water, from a wide-angle perspective.",train,demo_collection
+IMG_00882,heritage,"A stone temple featuring carved stone reliefs, on an overcast day.",train,demo_archive
+IMG_00883,urban,"A city square featuring pedestrian pathways, from a wide-angle perspective.",train,demo_field
+IMG_00884,heritage,"A carved gateway featuring ornamental carvings, from a wide-angle perspective.",validation,demo_collection
+IMG_00885,nature,"A mangrove forest featuring dense vegetation, from a wide-angle perspective.",train,demo_collection
+IMG_00886,nature,"A mangrove forest featuring dense vegetation, in soft morning light.",test,demo_collection
+IMG_00887,nature,"A lake featuring rock formations, in the late afternoon.",validation,demo_field
+IMG_00888,urban,"A public park featuring road markings, on an overcast day.",test,demo_field
+IMG_00889,urban,"A bus terminal featuring modern buildings, in the late afternoon.",train,demo_collection
+IMG_00890,heritage,"A ancient shrine featuring layered roofs, with visitors in the background.",train,demo_field
+IMG_00891,heritage,"A stone temple featuring layered roofs, in the late afternoon.",train,demo_archive
+IMG_00892,urban,"A street market featuring pedestrian pathways, on an overcast day.",validation,demo_archive
+IMG_00893,urban,"A pedestrian bridge featuring modern buildings, in the late afternoon.",train,demo_collection
+IMG_00894,urban,"A railway station featuring pedestrian pathways, under a clear sky.",train,demo_archive
+IMG_00895,heritage,"A heritage museum featuring ornamental carvings, in soft morning light.",train,demo_field
+IMG_00896,heritage,"A brick tower featuring ornamental carvings, in soft morning light.",test,demo_collection
+IMG_00897,heritage,"A ornamental statue featuring decorative pillars, with visitors in the background.",test,demo_collection
+IMG_00898,nature,"A waterfall featuring a distant tree line, from a wide-angle perspective.",train,demo_collection
+IMG_00899,urban,"A bus terminal featuring pedestrian pathways, under a clear sky.",validation,demo_field
+IMG_00900,heritage,"A brick tower featuring a paved courtyard, under a clear sky.",test,demo_archive
+IMG_00901,nature,"A forest trail featuring rolling hills, under a clear sky.",train,demo_archive
+IMG_00902,heritage,"A traditional pavilion featuring layered roofs, in the late afternoon.",train,demo_archive
+IMG_00903,heritage,"A brick tower featuring a paved courtyard, in the late afternoon.",train,demo_archive
+IMG_00904,heritage,"A ancient shrine featuring a paved courtyard, in soft morning light.",train,demo_archive
+IMG_00905,nature,"A forest trail featuring a distant tree line, with visitors in the background.",train,demo_field
+IMG_00906,nature,"A mountain ridge featuring rock formations, with visitors in the background.",train,demo_field
+IMG_00907,heritage,"A carved gateway featuring ornamental carvings, in the late afternoon.",validation,demo_collection
+IMG_00908,heritage,"A historic monument featuring layered roofs, with visitors in the background.",train,demo_collection
+IMG_00909,heritage,"A brick tower featuring a paved courtyard, on an overcast day.",train,demo_field
+IMG_00910,heritage,"A stone temple featuring layered roofs, in soft morning light.",validation,demo_collection
+IMG_00911,urban,"A residential street featuring road markings, in soft morning light.",train,demo_archive
+IMG_00912,heritage,"A heritage museum featuring decorative pillars, from a wide-angle perspective.",test,demo_archive
+IMG_00913,nature,"A coastal cliff featuring a distant tree line, in soft morning light.",test,demo_field
+IMG_00914,heritage,"A historic monument featuring layered roofs, with visitors in the background.",train,demo_field
+IMG_00915,heritage,"A carved gateway featuring decorative pillars, in the late afternoon.",train,demo_field
+IMG_00916,nature,"A mountain ridge featuring dense vegetation, with visitors in the background.",train,demo_collection
+IMG_00917,nature,"A rice terrace featuring rock formations, under a clear sky.",train,demo_collection
+IMG_00918,nature,"A forest trail featuring rolling hills, from a wide-angle perspective.",validation,demo_archive
+IMG_00919,heritage,"A ancient shrine featuring layered roofs, under a clear sky.",train,demo_collection
+IMG_00920,heritage,"A brick tower featuring ornamental carvings, from a wide-angle perspective.",train,demo_field
+IMG_00921,nature,"A waterfall featuring rock formations, in soft morning light.",train,demo_field
+IMG_00922,nature,"A forest trail featuring dense vegetation, in soft morning light.",validation,demo_field
+IMG_00923,heritage,"A brick tower featuring decorative pillars, under a clear sky.",train,demo_field
+IMG_00924,heritage,"A ancient shrine featuring decorative pillars, in the late afternoon.",train,demo_archive
+IMG_00925,nature,"A mangrove forest featuring dense vegetation, in the late afternoon.",validation,demo_archive
+IMG_00926,heritage,"A brick tower featuring decorative pillars, under a clear sky.",test,demo_collection
+IMG_00927,urban,"A office building featuring public seating, in soft morning light.",train,demo_field
+IMG_00928,urban,"A public park featuring public seating, in the late afternoon.",train,demo_collection
+IMG_00929,heritage,"A carved gateway featuring decorative pillars, on an overcast day.",train,demo_collection
+IMG_00930,urban,"A bus terminal featuring street lighting, from a wide-angle perspective.",validation,demo_archive
+IMG_00931,heritage,"A historic monument featuring decorative pillars, on an overcast day.",test,demo_archive
+IMG_00932,nature,"A lake featuring rolling hills, with visitors in the background.",train,demo_collection
+IMG_00933,urban,"A street market featuring street lighting, in soft morning light.",train,demo_archive
+IMG_00934,heritage,"A ancient shrine featuring ornamental carvings, in the late afternoon.",train,demo_collection
+IMG_00935,heritage,"A stone temple featuring layered roofs, under a clear sky.",train,demo_field
+IMG_00936,heritage,"A ornamental statue featuring layered roofs, in soft morning light.",test,demo_field
+IMG_00937,nature,"A mountain ridge featuring rock formations, in soft morning light.",train,demo_archive
+IMG_00938,urban,"A bus terminal featuring street lighting, from a wide-angle perspective.",train,demo_archive
+IMG_00939,urban,"A city square featuring street lighting, with visitors in the background.",test,demo_field
+IMG_00940,nature,"A river valley featuring rock formations, with visitors in the background.",train,demo_archive
+IMG_00941,nature,"A mangrove forest featuring clear water, with visitors in the background.",train,demo_collection
+IMG_00942,nature,"A forest trail featuring a distant tree line, under a clear sky.",train,demo_archive
+IMG_00943,urban,"A office building featuring road markings, in the late afternoon.",train,demo_collection
+IMG_00944,heritage,"A brick tower featuring ornamental carvings, from a wide-angle perspective.",validation,demo_archive
+IMG_00945,heritage,"A brick tower featuring layered roofs, on an overcast day.",train,demo_field
+IMG_00946,heritage,"A stone temple featuring ornamental carvings, in soft morning light.",train,demo_collection
+IMG_00947,nature,"A waterfall featuring rock formations, in the late afternoon.",validation,demo_collection
+IMG_00948,nature,"A mangrove forest featuring rolling hills, on an overcast day.",train,demo_archive
+IMG_00949,nature,"A coastal cliff featuring rolling hills, under a clear sky.",train,demo_collection
+IMG_00950,nature,"A mountain ridge featuring dense vegetation, under a clear sky.",train,demo_field
+IMG_00951,nature,"A waterfall featuring a distant tree line, from a wide-angle perspective.",train,demo_collection
+IMG_00952,nature,"A mountain ridge featuring rolling hills, in the late afternoon.",train,demo_archive
+IMG_00953,urban,"A railway station featuring street lighting, in soft morning light.",train,demo_collection
+IMG_00954,heritage,"A ancient shrine featuring layered roofs, from a wide-angle perspective.",test,demo_field
+IMG_00955,heritage,"A traditional pavilion featuring carved stone reliefs, in soft morning light.",validation,demo_archive
+IMG_00956,nature,"A rice terrace featuring dense vegetation, with visitors in the background.",train,demo_field
+IMG_00957,nature,"A forest trail featuring a distant tree line, with visitors in the background.",train,demo_collection
+IMG_00958,nature,"A river valley featuring rolling hills, with visitors in the background.",train,demo_collection
+IMG_00959,heritage,"A ancient shrine featuring ornamental carvings, from a wide-angle perspective.",train,demo_archive
+IMG_00960,heritage,"A traditional pavilion featuring carved stone reliefs, from a wide-angle perspective.",train,demo_archive
+IMG_00101,heritage,"A brick tower featuring layered roofs, under a clear sky.",train,demo_collection
+IMG_00102,nature,"A lake featuring rock formations, from a wide-angle perspective.",train,demo_collection
+IMG_00103,heritage,"A stone temple featuring decorative pillars, in soft morning light.",test,demo_collection
+IMG_00104,heritage,"A traditional pavilion featuring a paved courtyard, from a wide-angle perspective.",train,demo_archive
+IMG_00105,nature,"A rice terrace featuring clear water, in soft morning light.",train,demo_collection
+IMG_00106,nature,"A mountain ridge featuring clear water, under a clear sky.",train,demo_field
+IMG_00107,nature,"A mangrove forest featuring rolling hills, from a wide-angle perspective.",train,demo_collection
+IMG_00108,nature,"A coastal cliff featuring dense vegetation, from a wide-angle perspective.",test,demo_collection
+IMG_00109,nature,"A waterfall featuring a distant tree line, under a clear sky.",train,demo_field
+IMG_00110,nature,"A waterfall featuring a distant tree line, from a wide-angle perspective.",train,demo_field
+IMG_00111,urban,"A city square featuring public seating, on an overcast day.",train,demo_field
+IMG_00112,nature,"A mangrove forest featuring rock formations, from a wide-angle perspective.",train,demo_collection
+IMG_00113,heritage,"A ornamental statue featuring a paved courtyard, with visitors in the background.",test,demo_collection
+IMG_00114,heritage,"A carved gateway featuring carved stone reliefs, on an overcast day.",test,demo_archive
+IMG_00115,urban,"A bus terminal featuring modern buildings, under a clear sky.",train,demo_field
+IMG_00116,heritage,"A carved gateway featuring layered roofs, on an overcast day.",train,demo_collection
+IMG_00117,nature,"A rice terrace featuring a distant tree line, under a clear sky.",train,demo_archive
+IMG_00118,heritage,"A brick tower featuring a paved courtyard, in the late afternoon.",test,demo_collection
+IMG_00119,nature,"A river valley featuring rolling hills, under a clear sky.",train,demo_archive
+IMG_00120,nature,"A coastal cliff featuring clear water, from a wide-angle perspective.",train,demo_field
+IMG_00121,nature,"A lake featuring rolling hills, from a wide-angle perspective.",train,demo_field
+IMG_00122,nature,"A rice terrace featuring clear water, on an overcast day.",train,demo_collection
+IMG_00123,heritage,"A historic monument featuring ornamental carvings, from a wide-angle perspective.",train,demo_archive
+IMG_00124,nature,"A rice terrace featuring a distant tree line, in the late afternoon.",train,demo_archive
+IMG_00125,urban,"A street market featuring street lighting, on an overcast day.",train,demo_archive
+IMG_00126,nature,"A mountain ridge featuring clear water, under a clear sky.",validation,demo_collection
+IMG_00127,heritage,"A traditional pavilion featuring a paved courtyard, under a clear sky.",test,demo_collection
+IMG_00128,heritage,"A ornamental statue featuring a paved courtyard, on an overcast day.",train,demo_archive
+IMG_00129,heritage,"A ornamental statue featuring carved stone reliefs, under a clear sky.",train,demo_archive
+IMG_00130,nature,"A forest trail featuring rock formations, in soft morning light.",test,demo_field
+IMG_00131,heritage,"A carved gateway featuring carved stone reliefs, in the late afternoon.",test,demo_collection
+IMG_00132,nature,"A coastal cliff featuring a distant tree line, with visitors in the background.",train,demo_field
+IMG_00133,heritage,"A brick tower featuring layered roofs, in the late afternoon.",train,demo_collection
+IMG_00134,urban,"A city square featuring street lighting, from a wide-angle perspective.",train,demo_collection
+IMG_00135,heritage,"A carved gateway featuring decorative pillars, in the late afternoon.",train,demo_archive
+IMG_00136,nature,"A river valley featuring clear water, under a clear sky.",train,demo_collection
+IMG_00137,heritage,"A ornamental statue featuring carved stone reliefs, from a wide-angle perspective.",train,demo_field
+IMG_00138,urban,"A office building featuring public seating, under a clear sky.",train,demo_collection
+IMG_00139,heritage,"A ancient shrine featuring decorative pillars, under a clear sky.",train,demo_field
+IMG_00140,nature,"A rice terrace featuring rolling hills, under a clear sky.",train,demo_field
