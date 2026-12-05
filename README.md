@@ -1,6 +1,5 @@
 # DataLens — Dataset Quality Studio
 
-**Periksa, validasi, dan bersihkan dataset CSV sebelum digunakan untuk machine learning atau analisis data.**
 
 DataLens adalah aplikasi web berbasis Next.js dan TypeScript yang membantu pengguna memahami struktur dataset, menemukan masalah kualitas, dan menyiapkan hasil pembersihan secara terkontrol. Seluruh pemrosesan dataset dilakukan di browser.
 
