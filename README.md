@@ -165,24 +165,6 @@ Sembilan unit test mencakup parsing CSV, penolakan input tidak valid, masalah ya
 
 Workflow GitHub Actions menjalankan test, typecheck, dan build pada push serta pull request. Unit test tidak menggantikan pengujian interaksi di browser; uji pemilih file, drag-and-drop, tampilan mobile, dan unduhan CSV secara manual.
 
-## Troubleshooting
-
-- **Dialog file tidak terbuka:** lakukan hard refresh (`Ctrl + Shift + R`) dan coba melalui browser di `http://localhost:3000`. Area impor juga menerima drag-and-drop.
-- **Akses melalui alamat jaringan lokal diblokir:** sesuaikan `allowedDevOrigins` di `next.config.ts` dengan hostname/IP yang dipakai, tanpa protokol atau port, lalu restart server development. Konfigurasi saat ini memuat alamat jaringan lokal pengembangan.
-- **File ditolak:** periksa ekstensi, batas ukuran, delimiter koma, header, dan jumlah field. Pesan kesalahan muncul tanpa mengganti dataset aktif.
-- **Tidak ada baris hasil:** ubah pilihan pada **Cleaning recipe** dan periksa aturan label.
-- **Data hilang setelah refresh:** perilaku ini disengaja; unduh hasil sebelum menutup atau memuat ulang halaman.
-
-## Pengembangan berikutnya
-
-Fitur berikut masih berupa rencana, bukan kemampuan yang sudah tersedia:
-
-- Pemrosesan melalui Web Worker untuk mengurangi beban thread UI.
-- Aturan kolom wajib, tipe numerik, rentang nilai, dan ID unik.
-- Deteksi kebocoran antar-split dataset.
-- Ekspor laporan audit JSON.
-- Penyuntingan sel dan strategi pengisian nilai kosong.
-
 ---
 
 Dibuat oleh [Filbert Hainsly](https://github.com/FilbertHainsly).
