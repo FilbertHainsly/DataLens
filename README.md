@@ -150,8 +150,6 @@ DataLens/
 └── tsconfig.json
 ```
 
-Server Next.js menyajikan halaman aplikasi. Dashboard merupakan React Client Component, sedangkan modul audit dan pembersihan terpisah dari UI agar bisa diuji secara mandiri.
-
 ## Pengujian dan build produksi
 
 ```bash
@@ -160,10 +158,6 @@ npm run typecheck
 npm run build
 npm start
 ```
-
-Sembilan unit test mencakup parsing CSV, penolakan input tidak valid, masalah yang tumpang tindih, validasi label, duplikat, perlindungan ekspor, pembersihan selektif, data asli yang tetap utuh, dan hasil pembersihan kosong.
-
-Workflow GitHub Actions menjalankan test, typecheck, dan build pada push serta pull request. Unit test tidak menggantikan pengujian interaksi di browser; uji pemilih file, drag-and-drop, tampilan mobile, dan unduhan CSV secara manual.
 
 ---
 
